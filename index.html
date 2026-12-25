@@ -1443,7 +1443,7 @@
       if (e.key === 'ArrowRight') { currentIdx++; renderLightbox(); }
     });
 
-    // Live Quote Form -> FormSubmit AJAX (delivers directly to kinghornaerial@gmail.com)
+    // Live Quote Form -> Web3Forms AJAX (delivers directly to kinghornaerial@gmail.com)
     const quoteForm = document.getElementById('quoteForm');
     const submitBtn = document.getElementById('submitBtn');
     const formStatus = document.getElementById('formStatus');
@@ -1463,11 +1463,13 @@
       const smsBody = encodeURIComponent(`Hi Kinghorn Studio! Quote request from ${name} (${location}) for ${service}: ${details}`);
 
       try {
-        const res = await fetch('https://formsubmit.co/ajax/kinghornaerial@gmail.com', {
+        const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
-            _subject: `New Kinghorn Studio Quote Request — ${service}`,
+            access_key: '052b6b14-eda3-4bff-a02a-02d823914979',
+            subject: `New Kinghorn Studio Quote Request — ${service}`,
+            from_name: 'Kinghorn Studio Website',
             name,
             contact,
             service,
@@ -1477,7 +1479,8 @@
           })
         });
 
-        if (res.ok) {
+        const data = await res.json();
+        if (res.ok && data.success) {
           formStatus.innerHTML = `
             <strong>Quote request received!</strong> Thanks ${name}—we'll get back to you shortly.<br/>
             Need a faster reply? <a href="sms:9036476432?body=${smsBody}" style="color:var(--gold); font-weight:700;">Tap here to text (903) 647-6432</a>.
@@ -1485,7 +1488,7 @@
           formStatus.classList.add('show');
           quoteForm.reset();
         } else {
-          throw new Error('Submission fallback');
+          throw new Error(data.message || 'Submission fallback');
         }
       } catch (err) {
         const mailSubject = encodeURIComponent(`Quote Request: ${service}`);
