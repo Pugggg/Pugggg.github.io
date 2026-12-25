@@ -1,0 +1,9 @@
+{
+  "name": "Kinghorn Creative Studio",
+  "short_name": "Kinghorn Studio",
+  "description": "FAA Part 107 aerial photography, 4K drone video, website revamps, and short-form content across Texoma & DFW.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#090a0d",
+  "theme_color": "#090a0d"
+}

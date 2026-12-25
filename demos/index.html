@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Website Demos &amp; Client Previews — Kinghorn Creative Studio</title>
+  <meta name="description" content="Explore interactive local business website demos built by Kinghorn Creative Studio, or enter your private client access code to preview your custom site mockup." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#090a0d" />
+  <link rel="canonical" href="https://kinghornstudio.com/demos/" />
+  <link rel="manifest" href="../site.webmanifest" />
+
+  <!-- Custom Geometric House-K Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0d'/%3E%3Cpath d='M16 14h11v18l-11 8V14z' fill='%23e5b567'/%3E%3Cpath d='M16 45L45 14h9L24 46l-8 5v-6z' fill='%23e5b567'/%3E%3Cpath d='M33 34l17 17h-9L29 38l4-4z' fill='%23e5b567'/%3E%3Crect x='29.5' y='44' width='3.2' height='3.2' fill='%23e5b567'/%3E%3Crect x='33.8' y='44' width='3.2' height='3.2' fill='%23e5b567'/%3E%3Crect x='29.5' y='48.3' width='3.2' height='3.2' fill='%23e5b567'/%3E%3Crect x='33.8' y='48.3' width='3.2' height='3.2' fill='%23e5b567'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kinghorn Creative Studio" />
+  <meta property="og:url" content="https://kinghornstudio.com/demos/" />
+  <meta property="og:title" content="Live Website Demos &amp; Client Previews — Kinghorn Creative Studio" />
+  <meta property="og:description" content="Browse public website demos built by Kinghorn Creative Studio or unlock your private custom website preview with an access code." />
+  <meta property="og:image" content="https://kinghornstudio.com/assets/twilight-pool-topdown.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://kinghornstudio.com/demos/#webpage",
+        "url": "https://kinghornstudio.com/demos/",
+        "name": "Live Website Demos & Client Previews — Kinghorn Creative Studio",
+        "description": "Public website revamp demos and private password-protected client previews built by Kinghorn Creative Studio.",
+        "isPartOf": { "@id": "https://kinghornstudio.com/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Kinghorn Creative Studio",
+            "item": "https://kinghornstudio.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Demo Sites",
+            "item": "https://kinghornstudio.com/demos/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #090a0d;
+      --bg-elev: #111319;
+      --bg-card: #161922;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(229, 181, 103, 0.36);
+      --text: #f5f3ee;
+      --muted: #9fa5b4;
+      --gold: #e5b567;
+      --gold-deep: #c48d3a;
+      --gold-soft: rgba(229, 181, 103, 0.13);
+      --green: #38c172;
+      --danger: #f06a6a;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Sticky Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 10, 13, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(145deg, rgba(229, 181, 103, 0.18), rgba(229, 181, 103, 0.04));
+      border: 1px solid rgba(229, 181, 103, 0.44);
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-text strong {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .brand-text span {
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 11px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, filter 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f0c982, var(--gold-deep));
+      color: #090a0d;
+    }
+
+    .btn-primary:hover { filter: brightness(1.07); }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-ghost {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(229, 181, 103, 0.3);
+    }
+
+    .btn-ghost:hover {
+      background: var(--gold);
+      color: #090a0d;
+    }
+
+    .nav-actions .btn {
+      padding: 9px 14px;
+      font-size: 0.84rem;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 640px) {
+      .nav-actions .btn {
+        padding: 10px 18px;
+        font-size: 0.88rem;
+      }
+    }
+
+    .hide-xs { display: none; }
+    @media (min-width: 560px) {
+      .hide-xs { display: inline-flex; }
+    }
+
+    /* Page Hero */
+    .page-hero {
+      padding: 64px 0 42px;
+      background:
+        radial-gradient(circle at 82% 15%, rgba(229, 181, 103, 0.14), transparent 44%),
+        radial-gradient(circle at 10% 80%, rgba(229, 181, 103, 0.06), transparent 40%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .back-crumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+      margin-bottom: 20px;
+      transition: color 0.15s;
+    }
+
+    .back-crumb:hover { color: var(--gold); }
+
+    .eyebrow {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .page-hero h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(2.6rem, 6vw, 4.2rem);
+      font-weight: 400;
+      line-height: 1.02;
+      max-width: 18ch;
+      margin-bottom: 14px;
+    }
+
+    .page-hero h1 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .page-hero p.lead {
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 62ch;
+    }
+
+    main { flex: 1; }
+
+    section {
+      padding: 58px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-elev);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Private Client Access Portal */
+    .portal-card {
+      background: linear-gradient(145deg, rgba(229, 181, 103, 0.12) 0%, rgba(22, 25, 34, 0.96) 55%);
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    @media (min-width: 860px) {
+      .portal-card { grid-template-columns: 1.1fr 1fr; padding: 36px; }
+    }
+
+    .portal-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 181, 103, 0.38);
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .portal-copy h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+      font-weight: 400;
+      line-height: 1.08;
+      margin-bottom: 10px;
+    }
+
+    .portal-copy h2 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .portal-copy p {
+      color: #c9ccd6;
+      font-size: 0.94rem;
+      max-width: 52ch;
+    }
+
+    .portal-form-box {
+      background: rgba(9, 10, 13, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .portal-label {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .code-input-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .code-field-wrap {
+      position: relative;
+      flex: 1 1 200px;
+    }
+
+    .code-field-wrap input {
+      width: 100%;
+      padding: 13px 44px 13px 15px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #0b0d12;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .code-field-wrap input:focus {
+      border-color: var(--gold);
+    }
+
+    .toggle-vis {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .toggle-vis:hover { color: var(--gold); }
+
+    .portal-feedback {
+      margin-top: 12px;
+      font-size: 0.86rem;
+      min-height: 20px;
+    }
+
+    .portal-feedback.error {
+      color: var(--danger);
+    }
+
+    .unlocked-box {
+      display: none;
+      margin-top: 16px;
+      padding: 18px;
+      border-radius: 14px;
+      background: rgba(56, 193, 114, 0.11);
+      border: 1px solid rgba(56, 193, 114, 0.38);
+      animation: fadeSlide 0.25s ease;
+    }
+
+    .unlocked-box.show { display: block; }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .unlocked-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+
+    .unlocked-box h3 {
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    .unlocked-box p {
+      font-size: 0.86rem;
+      color: #d6f5e3;
+      margin-bottom: 14px;
+    }
+
+    /* Public Demos Section */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .section-head h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(2.1rem, 4.4vw, 3rem);
+      font-weight: 400;
+      line-height: 1.05;
+    }
+
+    .section-head h2 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 58ch;
+      margin-top: 6px;
+    }
+
+    .demos-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    @media (min-width: 760px) {
+      .demos-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .demo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .demo-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+
+    .demo-preview-bar {
+      background: linear-gradient(135deg, #1e1a14 0%, #131210 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 26px 26px 22px;
+      position: relative;
+    }
+
+    .browser-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .browser-dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .browser-dots .url-pill {
+      margin-left: 8px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      width: auto;
+      height: auto;
+      font-size: 0.72rem;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+    }
+
+    .demo-niche {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .demo-preview-bar h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 400;
+      line-height: 1.08;
+    }
+
+    .demo-body {
+      padding: 24px 26px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+    }
+
+    .demo-body p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .feature-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .feature-pills span {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: #d6d8e0;
+    }
+
+    .demo-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Custom Preview CTA Card */
+    .cta-card {
+      background: linear-gradient(155deg, rgba(229, 181, 103, 0.1) 0%, var(--bg-card) 60%);
+      border: 1px dashed rgba(229, 181, 103, 0.42);
+      border-radius: 20px;
+      padding: 30px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .cta-card h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 400;
+      line-height: 1.08;
+    }
+
+    .cta-card p {
+      color: #cfd2dc;
+      font-size: 0.94rem;
+    }
+
+    .cta-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 4px 0 6px;
+    }
+
+    .cta-list li {
+      font-size: 0.88rem;
+      color: #e4e5ea;
+      display: flex;
+      gap: 8px;
+    }
+
+    .cta-list li::before {
+      content: "✓";
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    @media (max-width: 640px) {
+      .page-hero { padding: 44px 0 34px; }
+      section { padding: 44px 0; }
+      .portal-card { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <path d="M13 11h12v20L13 40V11z" fill="currentColor"/>
+            <path d="M13 44L47 11h10L23 45l-10 7v-8z" fill="currentColor"/>
+            <path d="M34 34l20 18h-10L29 38l5-4z" fill="currentColor"/>
+            <rect x="29" y="45" width="3.8" height="3.8" fill="currentColor"/>
+            <rect x="34.2" y="45" width="3.8" height="3.8" fill="currentColor"/>
+            <rect x="29" y="50.2" width="3.8" height="3.8" fill="currentColor"/>
+            <rect x="34.2" y="50.2" width="3.8" height="3.8" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Kinghorn</strong>
+          <span>Creative Studio</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="../" class="btn btn-outline hide-xs">← Main Site</a>
+        <a href="../?service=Website+Revamp#quote" class="btn btn-primary">Request a Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <header class="page-hero">
+    <div class="container">
+      <a href="../" class="back-crumb">← Back to Kinghorn Creative Studio</a>
+      <span class="eyebrow">Website Showcase &amp; Client Portal</span>
+      <h1>Live <em>demo sites</em> &amp; private client previews.</h1>
+      <p class="lead">
+        Explore our public website concepts below to see how we design fast, mobile-first sites for local businesses—or enter your private access code to unlock a custom preview built for your business.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Private Client Access Code Gate -->
+    <section aria-labelledby="portalHeading">
+      <div class="container">
+        <div class="portal-card">
+          <div class="portal-copy">
+            <span class="portal-badge">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Private Client Preview
+            </span>
+            <h2 id="portalHeading">Have a <em>private demo</em> password?</h2>
+            <p>
+              When we design a custom website preview specifically for your business, it stays unlisted from our public showcase. Enter the access code we sent you via text or email to unlock it.
+            </p>
+          </div>
+
+          <div class="portal-form-box">
+            <form id="accessForm" autocomplete="off">
+              <label class="portal-label" for="accessCode">Client Access Code</label>
+              <div class="code-input-row">
+                <div class="code-field-wrap">
+                  <input
+                    id="accessCode"
+                    type="password"
+                    placeholder="Enter your password..."
+                    aria-label="Client preview password"
+                    required
+                  />
+                  <button type="button" class="toggle-vis" id="toggleVis" aria-label="Show password">Show</button>
+                </div>
+                <button type="submit" class="btn btn-primary" id="unlockBtn">Unlock Demo →</button>
+              </div>
+              <div class="portal-feedback" id="portalFeedback" role="status" aria-live="polite"></div>
+            </form>
+
+            <div class="unlocked-box" id="unlockedBox">
+              <div class="unlocked-tag">✓ Access Unlocked</div>
+              <h3 id="unlockedTitle"></h3>
+              <p id="unlockedDesc"></p>
+              <a id="unlockedLink" href="#" class="btn btn-primary" style="width:100%;">Open Your Private Preview →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Public Demos Showcase -->
+    <section class="section-alt" aria-labelledby="publicDemosHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Public Showcase</span>
+            <h2 id="publicDemosHeading">Explore our <em>live demos</em>.</h2>
+            <p>Every demo is fully clickable—test the mobile layout, menus, booking modals, and speed yourself.</p>
+          </div>
+        </div>
+
+        <div class="demos-grid" id="publicDemosGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Kinghorn Creative Studio • Texoma, DFW &amp; Beyond</span>
+      <div class="footer-links">
+        <a href="../">Main Site</a>
+        <a href="tel:9036476432">(903) 647-6432</a>
+        <a href="mailto:kinghornaerial@gmail.com">kinghornaerial@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // =========================================================================
+    // 1. PUBLIC DEMOS REGISTRY
+    // Add any new public demo object to this array and it appears automatically.
+    // =========================================================================
+    const PUBLIC_DEMOS = [
+      {
+        title: 'Crown & Blade Barbershop',
+        niche: 'Barbershop • Booking & Menu',
+        urlLabel: 'kinghornstudio.com/crown-and-blade/',
+        href: '../crown-and-blade/',
+        description:
+          'A sharp, high-converting local barbershop site with a live open/closed badge, filterable service menu, barber roster, Google reviews, and an interactive appointment booking modal.',
+        features: [
+          'Live Open/Closed Status',
+          'Filterable Price Menu',
+          'Interactive Booking Modal',
+          'Mobile Call & Book Bar'
+        ]
+      }
+    ];
+
+    // Render public demos + Free Custom Preview CTA card
+    const grid = document.getElementById('publicDemosGrid');
+    PUBLIC_DEMOS.forEach((demo) => {
+      const card = document.createElement('article');
+      card.className = 'demo-card';
+      card.innerHTML = `
+        <div class="demo-preview-bar">
+          <div class="browser-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <span class="url-pill">${demo.urlLabel}</span>
+          </div>
+          <span class="demo-niche">${demo.niche}</span>
+          <h3>${demo.title}</h3>
+        </div>
+        <div class="demo-body">
+          <p>${demo.description}</p>
+          <div class="feature-pills">
+            ${demo.features.map((f) => `<span>${f}</span>`).join('')}
+          </div>
+          <div class="demo-foot">
+            <a href="${demo.href}" class="btn btn-primary">Launch Live Demo →</a>
+            <a href="../?service=Website+Revamp#quote" class="btn btn-outline">Want One Like This?</a>
+          </div>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+
+    const ctaCard = document.createElement('article');
+    ctaCard.className = 'cta-card';
+    ctaCard.innerHTML = `
+      <span class="eyebrow" style="margin-bottom:0;">Free Custom Preview</span>
+      <h3>See your business with a modern website before you pay.</h3>
+      <p>
+        We build private, password-protected preview mockups for local contractors, barbers, detailers, realtors, and service businesses—zero obligation.
+      </p>
+      <ul class="cta-list">
+        <li>Tailored to your real services, reviews &amp; contact info</li>
+        <li>Mobile-first speed &amp; local Google SEO built in</li>
+        <li>Portfolio-building intro rates available right now</li>
+      </ul>
+      <div class="demo-foot">
+        <a href="../?service=Website+Revamp&intro=1#quote" class="btn btn-ghost">Request Your Free Preview →</a>
+      </div>
+    `;
+    grid.appendChild(ctaCard);
+
+    // =========================================================================
+    // 2. PRIVATE CLIENT DEMOS REGISTRY (SHA-256 + Sealed Payload)
+    // Passwords are never stored in plaintext, and private folder URLs stay
+    // sealed until the matching password is entered.
+    // To add a new private client demo, just ask Antigravity to build the
+    // demo and register its password here.
+    // =========================================================================
+    const PRIVATE_DEMOS = {
+      // Sample test code ("preview") — unlocks Crown & Blade so you can test the gate
+      '67d15210e2cbbddae009d2ac4bf63a867cba73869d75516887089eed0f70d089':
+        'Ile7cs4vRrPzZCSH5xVL1rVXgsbq+8c/n5pTqv694/o2Be03mC1K8qEjRc+qMUSb4xulitvty2m8j0Toy7315DAQuDtYw4GxiycVl+0QVp78B+KGqfHNa7jZG+rfqv39eRSseN8wULG/IxWc7gtAkrOVQD6r68p2rttIu7un/+V5Bb1yzCJX9OklC5ztDFHW4wWl3OL61Wz9jk+k9Kz7vHtZ7W7ILwGr62hJ2usQSoH9WqHE77LAc7yfROe5sg=='
+    };
+
+    // Pure-JS SHA-256 (works on both HTTPS and local file:// previews)
+    function sha256Bytes(str) {
+      const bytes = new TextEncoder().encode(str);
+      const K = [
+        0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+        0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+        0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+        0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+        0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+        0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+        0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+        0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+      ];
+      let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+      const bitLen = bytes.length * 8;
+      const paddedLen = Math.ceil((bytes.length + 9) / 64) * 64;
+      const padded = new Uint8Array(paddedLen);
+      padded.set(bytes);
+      padded[bytes.length] = 0x80;
+      const view = new DataView(padded.buffer);
+      view.setUint32(paddedLen - 8, Math.floor(bitLen / 0x100000000), false);
+      view.setUint32(paddedLen - 4, bitLen >>> 0, false);
+
+      const W = new Uint32Array(64);
+      const rotr = (x, n) => (x >>> n) | (x << (32 - n));
+
+      for (let i = 0; i < paddedLen; i += 64) {
+        for (let t = 0; t < 16; t++) W[t] = view.getUint32(i + t * 4, false);
+        for (let t = 16; t < 64; t++) {
+          const s0 = rotr(W[t - 15], 7) ^ rotr(W[t - 15], 18) ^ (W[t - 15] >>> 3);
+          const s1 = rotr(W[t - 2], 17) ^ rotr(W[t - 2], 19) ^ (W[t - 2] >>> 10);
+          W[t] = (W[t - 16] + s0 + W[t - 7] + s1) >>> 0;
+        }
+        let [a, b, c, d, e, f, g, h] = H;
+        for (let t = 0; t < 64; t++) {
+          const S1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);
+          const ch = (e & f) ^ (~e & g);
+          const temp1 = (h + S1 + ch + K[t] + W[t]) >>> 0;
+          const S0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);
+          const maj = (a & b) ^ (a & c) ^ (b & c);
+          const temp2 = (S0 + maj) >>> 0;
+          h = g; g = f; f = e; e = (d + temp1) >>> 0;
+          d = c; c = b; b = a; a = (temp1 + temp2) >>> 0;
+        }
+        H = H.map((v, idx) => (v + [a, b, c, d, e, f, g, h][idx]) >>> 0);
+      }
+      const out = new Uint8Array(32);
+      const outView = new DataView(out.buffer);
+      H.forEach((v, idx) => outView.setUint32(idx * 4, v, false));
+      return out;
+    }
+
+    function toHex(bytes) {
+      return Array.from(bytes).map((b) => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    function unsealPayload(b64, keyBytes) {
+      const bin = atob(b64);
+      const out = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) {
+        out[i] = bin.charCodeAt(i) ^ keyBytes[i % keyBytes.length];
+      }
+      return JSON.parse(new TextDecoder().decode(out));
+    }
+
+    // Form & unlock interaction
+    const accessForm = document.getElementById('accessForm');
+    const accessInput = document.getElementById('accessCode');
+    const toggleVis = document.getElementById('toggleVis');
+    const feedback = document.getElementById('portalFeedback');
+    const unlockedBox = document.getElementById('unlockedBox');
+    const unlockedTitle = document.getElementById('unlockedTitle');
+    const unlockedDesc = document.getElementById('unlockedDesc');
+    const unlockedLink = document.getElementById('unlockedLink');
+
+    toggleVis.addEventListener('click', () => {
+      const hidden = accessInput.type === 'password';
+      accessInput.type = hidden ? 'text' : 'password';
+      toggleVis.textContent = hidden ? 'Hide' : 'Show';
+      toggleVis.setAttribute('aria-label', hidden ? 'Hide password' : 'Show password');
+    });
+
+    function tryUnlock(rawCode) {
+      const normalized = rawCode.trim().toLowerCase();
+      feedback.textContent = '';
+      feedback.className = 'portal-feedback';
+      unlockedBox.classList.remove('show');
+
+      if (!normalized) return;
+
+      const lookupHash = toHex(sha256Bytes('ks-lookup:' + normalized));
+      const sealed = PRIVATE_DEMOS[lookupHash];
+
+      if (!sealed) {
+        feedback.textContent = 'Access code not recognized. Double-check your text or email, or reach out to Kinghorn Creative Studio.';
+        feedback.className = 'portal-feedback error';
+        return;
+      }
+
+      try {
+        const keyBytes = sha256Bytes(normalized);
+        const demo = unsealPayload(sealed, keyBytes);
+        unlockedTitle.textContent = demo.title;
+        unlockedDesc.textContent = demo.note || demo.niche || 'Your private custom website preview is ready.';
+        unlockedLink.href = demo.url;
+        unlockedBox.classList.add('show');
+      } catch (err) {
+        feedback.textContent = 'Could not unlock this preview. Please contact Kinghorn Creative Studio.';
+        feedback.className = 'portal-feedback error';
+      }
+    }
+
+    accessForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      tryUnlock(accessInput.value);
+    });
+
+    // Support direct ?code=... share links
+    (function checkUrlCode() {
+      const params = new URLSearchParams(window.location.search);
+      const code = params.get('code');
+      if (code) {
+        accessInput.value = code;
+        tryUnlock(code);
+      }
+    })();
+  </script>
+</body>
+</html>
