@@ -78,12 +78,16 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    @media (min-width: 2200px) {
+      html { font-size: 17.5px; }
+    }
     body {
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
       padding-bottom: 76px;
     }
 
@@ -94,8 +98,12 @@
     img { display: block; max-width: 100%; }
 
     .container {
-      width: min(1160px, 92%);
+      width: min(1200px, 92%);
       margin: 0 auto;
+    }
+
+    @media (min-width: 1800px) {
+      .container { width: min(1320px, 86%); }
     }
 
     /* Intro Portfolio-Building Banner */
@@ -250,9 +258,22 @@
       color: #090a0d;
     }
 
+    .nav-actions .btn {
+      padding: 9px 14px;
+      font-size: 0.84rem;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 640px) {
+      .nav-actions .btn {
+        padding: 11px 20px;
+        font-size: 0.9rem;
+      }
+    }
+
     .desktop-only { display: none; }
 
-    @media (min-width: 880px) {
+    @media (min-width: 920px) {
       .nav-links { display: flex; }
       .desktop-only { display: inline-flex; }
     }
@@ -260,7 +281,7 @@
     /* Full-Bleed Cinematic Hero */
     .hero {
       position: relative;
-      min-height: clamp(580px, 84vh, 800px);
+      min-height: clamp(520px, 80vh, 840px);
       display: flex;
       align-items: center;
       overflow: hidden;
@@ -436,17 +457,25 @@
       font-size: 1rem;
     }
 
-    /* Grids & Cards */
+    /* Grids & Cards (Locked responsive columns — no orphans on iPad, 1080p, 1440p, 4K) */
     .grid-2 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: 1fr;
       gap: 22px;
+    }
+
+    @media (min-width: 720px) {
+      .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: 1fr;
       gap: 20px;
+    }
+
+    @media (min-width: 720px) {
+      .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
 
     .card {
@@ -521,8 +550,12 @@
     /* Expandable Portfolio Folders */
     .folders-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: 1fr;
       gap: 20px;
+    }
+
+    @media (min-width: 680px) {
+      .folders-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
 
     .folder-card {
@@ -536,6 +569,8 @@
       color: var(--text);
       font-family: inherit;
       padding: 0;
+      display: flex;
+      flex-direction: column;
       transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
@@ -547,26 +582,6 @@
     .folder-card.active {
       border-color: var(--gold);
       box-shadow: 0 0 0 1px var(--gold), 0 18px 40px rgba(0, 0, 0, 0.45);
-    }
-
-    .folder-tab-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 16px;
-      background: rgba(255, 255, 255, 0.03);
-      border-bottom: 1px solid var(--border);
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--gold);
-    }
-
-    .folder-tab-left {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
     }
 
     .folder-cover {
@@ -682,8 +697,12 @@
 
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: 1fr;
       gap: 18px;
+    }
+
+    @media (min-width: 680px) {
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     .shot {
@@ -1063,6 +1082,15 @@
     .lb-close { top: 18px; right: 18px; }
     .lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
     .lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
+
+    @media (max-width: 640px) {
+      section { padding: 62px 0; }
+      .hero-content { padding: 54px 0 48px; }
+      .card, .quote-form-card, .offer-banner, .folder-drawer { padding: 22px; }
+      .lb-prev, .lb-next { top: auto; bottom: 22px; transform: none; }
+      .lb-prev { left: 24%; }
+      .lb-next { right: 24%; }
+    }
   </style>
 </head>
 <body>
@@ -1254,13 +1282,6 @@
       <!-- 3 Niche Folders -->
       <div class="folders-grid" role="tablist" aria-label="Portfolio collections">
         <button class="folder-card" data-folder="realestate" aria-expanded="false">
-          <div class="folder-tab-bar">
-            <span class="folder-tab-left">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-              Folder 01
-            </span>
-            <span>2 Photos</span>
-          </div>
           <div class="folder-cover">
             <img src="./assets/twilight-pool-topdown.jpg" alt="Real Estate aerial collection cover" loading="lazy" decoding="async" />
           </div>
@@ -1274,13 +1295,6 @@
         </button>
 
         <button class="folder-card" data-folder="commercial" aria-expanded="false">
-          <div class="folder-tab-bar">
-            <span class="folder-tab-left">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-              Folder 02
-            </span>
-            <span>2 Photos</span>
-          </div>
           <div class="folder-cover">
             <img src="./assets/coastal-pier-sunset.jpg" alt="Commercial aerial collection cover" loading="lazy" decoding="async" />
           </div>
@@ -1294,13 +1308,6 @@
         </button>
 
         <button class="folder-card" data-folder="adventure" aria-expanded="false">
-          <div class="folder-tab-bar">
-            <span class="folder-tab-left">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-              Folder 03
-            </span>
-            <span>2 Photos • Expanding</span>
-          </div>
           <div class="folder-cover">
             <img src="./assets/lake-texoma-golden.jpg" alt="Adventure aerial collection cover" loading="lazy" decoding="async" />
           </div>
