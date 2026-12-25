@@ -1284,29 +1284,27 @@
           <h3>Request a Custom Quote</h3>
           <p class="sub">No obligation—tell us what you need and we'll send back options fast.</p>
 
-          <form id="quoteForm" class="form-grid">
+          <form id="quoteForm" class="form-grid" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="052b6b14-eda3-4bff-a02a-02d823914979" />
+            <input type="hidden" name="subject" value="New Kinghorn Studio Quote Request" />
+            <input type="hidden" name="from_name" value="Kinghorn Studio Website" />
+            <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+
             <div class="form-row">
               <div class="field">
                 <label for="qName">Your Name</label>
                 <input id="qName" name="name" type="text" placeholder="Jordan Smith" required />
               </div>
               <div class="field">
-                <label for="qContact">Phone or Email</label>
-                <input id="qContact" name="contact" type="text" placeholder="(903) 555-0142 or email" required />
+                <label for="qEmail">Email</label>
+                <input id="qEmail" name="email" type="email" placeholder="jordan@example.com" required />
               </div>
             </div>
 
             <div class="form-row">
               <div class="field">
-                <label for="qService">Service Needed</label>
-                <select id="qService" name="service" required>
-                  <option>Real Estate Aerial Photography &amp; Video</option>
-                  <option>Construction Progress Aerials</option>
-                  <option>Commercial / Waterfront Aerials</option>
-                  <option>Website Revamp / Custom Site</option>
-                  <option>Short-Form Content (Reels / TikToks)</option>
-                  <option>Intro Portfolio-Building Bundle</option>
-                </select>
+                <label for="qPhone">Phone Number</label>
+                <input id="qPhone" name="phone" type="tel" placeholder="(903) 555-0142" />
               </div>
               <div class="field">
                 <label for="qLocation">City / Area</label>
@@ -1315,12 +1313,24 @@
             </div>
 
             <div class="field">
+              <label for="qService">Service Needed</label>
+              <select id="qService" name="service" required>
+                <option>Real Estate Aerial Photography &amp; Video</option>
+                <option>Construction Progress Aerials</option>
+                <option>Commercial / Waterfront Aerials</option>
+                <option>Website Revamp / Custom Site</option>
+                <option>Short-Form Content (Reels / TikToks)</option>
+                <option>Intro Portfolio-Building Bundle</option>
+              </select>
+            </div>
+
+            <div class="field">
               <label for="qDetails">Project Details</label>
-              <textarea id="qDetails" name="details" placeholder="Tell us about your property, business website, or content goals + your ideal timeline..." required></textarea>
+              <textarea id="qDetails" name="message" placeholder="Tell us about your property, business website, or content goals + your ideal timeline..." required></textarea>
             </div>
 
             <label class="checkbox-row">
-              <input type="checkbox" id="qIntroRate" name="intro_portfolio_rate" checked />
+              <input type="checkbox" id="qIntroRate" name="intro_portfolio_rate" value="Yes — requested portfolio-building intro rate" checked />
               <span>I'm interested in discounted <strong>portfolio-building introductory rates</strong>.</span>
             </label>
 
@@ -1454,29 +1464,21 @@
       submitBtn.textContent = 'Sending...';
 
       const name = document.getElementById('qName').value.trim();
-      const contact = document.getElementById('qContact').value.trim();
+      const email = document.getElementById('qEmail').value.trim();
+      const phone = document.getElementById('qPhone').value.trim();
       const service = document.getElementById('qService').value;
       const location = document.getElementById('qLocation').value.trim() || 'Texoma / DFW';
       const details = document.getElementById('qDetails').value.trim();
       const introRate = document.getElementById('qIntroRate').checked ? 'Yes — requested portfolio-building intro rate' : 'Standard quote';
 
       const smsBody = encodeURIComponent(`Hi Kinghorn Studio! Quote request from ${name} (${location}) for ${service}: ${details}`);
+      const formData = new FormData(quoteForm);
+      formData.set('subject', `New Kinghorn Studio Quote Request — ${service}`);
 
       try {
         const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({
-            access_key: '052b6b14-eda3-4bff-a02a-02d823914979',
-            subject: `New Kinghorn Studio Quote Request — ${service}`,
-            from_name: 'Kinghorn Studio Website',
-            name,
-            contact,
-            service,
-            location,
-            intro_rate: introRate,
-            details
-          })
+          body: formData
         });
 
         const data = await res.json();
@@ -1492,7 +1494,7 @@
         }
       } catch (err) {
         const mailSubject = encodeURIComponent(`Quote Request: ${service}`);
-        const mailBody = encodeURIComponent(`Name: ${name}\nContact: ${contact}\nService: ${service}\nLocation: ${location}\nIntro Rate: ${introRate}\n\nDetails:\n${details}`);
+        const mailBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\nLocation: ${location}\nIntro Rate: ${introRate}\n\nDetails:\n${details}`);
         formStatus.innerHTML = `
           <strong>Almost sent!</strong> Tap either button to send your request directly:<br/>
           <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
