@@ -3,287 +3,1506 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kinghorn Web Studio — Local Business Websites & Short-Form Content</title>
+  <title>Kinghorn Studio — FAA Part 107 Aerial Photography &amp; Creative Studio | Texoma &amp; DFW</title>
+  <meta name="description" content="FAA Part 107 certified aerial photography and drone video across Texoma and DFW (North Texas) for real estate, construction, and commercial projects—plus website revamps and short-form content." />
+  <link rel="canonical" href="https://kinghornstudio.com/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kinghornstudio.com/" />
+  <meta property="og:title" content="Kinghorn Studio — Aerial Photography &amp; Creative Studio | Texoma &amp; DFW" />
+  <meta property="og:description" content="FAA Part 107 drone imagery for construction, real estate &amp; commercial properties—plus custom website revamps and short-form content in Texoma &amp; DFW." />
+  <meta property="og:image" content="https://kinghornstudio.com/assets/twilight-pool-topdown.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Local SEO Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Kinghorn Studio",
+    "alternateName": "Kinghorn Aerial Imagery",
+    "url": "https://kinghornstudio.com/",
+    "image": "https://kinghornstudio.com/assets/twilight-pool-topdown.jpg",
+    "telephone": "+1-903-647-6432",
+    "email": "kinghornaerial@gmail.com",
+    "sameAs": [
+      "https://www.instagram.com/kinghornaerials/"
+    ],
+    "areaServed": [
+      "Texoma",
+      "Lake Texoma",
+      "Sherman, TX",
+      "Denison, TX",
+      "McKinney, TX",
+      "Frisco, TX",
+      "Plano, TX",
+      "Dallas-Fort Worth, TX",
+      "North Texas"
+    ],
+    "serviceType": [
+      "FAA Part 107 Aerial Photography",
+      "Real Estate Drone Imagery",
+      "Construction Progress Aerials",
+      "Commercial Drone Video",
+      "Website Revamps & Web Design",
+      "Short-Form Video Content"
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
   <style>
     :root {
-      --bg: #0b0c10;
-      --surface: #13151c;
-      --surface-2: #1b1e28;
-      --border: rgba(255, 255, 255, 0.08);
-      --text: #f4f4f6;
-      --muted: #9aa0ad;
-      --accent: #e5b869;
-      --accent-soft: rgba(229, 184, 105, 0.14);
+      --bg: #090a0d;
+      --bg-elev: #111319;
+      --bg-card: #161922;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(229, 181, 103, 0.34);
+      --text: #f5f3ee;
+      --muted: #9fa5b4;
+      --gold: #e5b567;
+      --gold-deep: #c48d3a;
+      --gold-soft: rgba(229, 181, 103, 0.13);
+      --green: #38c172;
+      --radius: 18px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at 20% 0%, rgba(229, 184, 105, 0.09), transparent 42%), var(--bg);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 76px;
     }
 
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+    }
+
+    img { display: block; max-width: 100%; }
+
     .container {
-      width: min(1080px, 92%);
+      width: min(1160px, 92%);
       margin: 0 auto;
     }
 
-    header {
-      padding: 24px 0;
+    /* Promo / Portfolio-Building Banner */
+    .promo-bar {
+      background: linear-gradient(90deg, #1b1710 0%, #272014 50%, #1b1710 100%);
+      border-bottom: 1px solid rgba(229, 181, 103, 0.28);
+      padding: 9px 14px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #f4e6cc;
+    }
+
+    .promo-bar strong {
+      color: var(--gold);
+      letter-spacing: 0.03em;
+    }
+
+    .promo-bar a {
+      color: var(--gold);
+      font-weight: 700;
+      margin-left: 6px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Sticky Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 10, 13, 0.82);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      font-size: 1.05rem;
-      color: var(--text);
+      gap: 11px;
       text-decoration: none;
+      color: var(--text);
     }
 
     .brand-mark {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, #f3ce85, #b88435);
-      color: #0b0c10;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, rgba(229, 181, 103, 0.2), rgba(229, 181, 103, 0.04));
+      border: 1px solid rgba(229, 181, 103, 0.42);
       display: grid;
       place-items: center;
-      font-weight: 800;
-      font-size: 0.9rem;
+      color: var(--gold);
+      flex-shrink: 0;
     }
 
-    .pill {
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-text strong {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .brand-text span {
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      list-style: none;
+      gap: 26px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid rgba(229, 184, 105, 0.25);
-      padding: 6px 14px;
-      border-radius: 999px;
-    }
-
-    .hero {
-      padding: 84px 0 56px;
-      max-width: 760px;
-    }
-
-    h1 {
-      font-family: 'Instrument Serif', Georgia, serif;
-      font-size: clamp(2.8rem, 6vw, 4.6rem);
-      line-height: 1.04;
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      margin: 20px 0 18px;
-    }
-
-    h1 em {
-      color: var(--accent);
-      font-style: italic;
-    }
-
-    .lead {
-      color: var(--muted);
-      font-size: 1.08rem;
-      max-width: 58ch;
-    }
-
-    .section-title {
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--accent);
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-      padding-bottom: 84px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      overflow: hidden;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(229, 184, 105, 0.45);
-    }
-
-    .card-thumb {
-      height: 185px;
-      background: linear-gradient(135deg, #1b1712 0%, #2a2117 60%, #141210 100%);
-      position: relative;
-      display: flex;
-      flex-direction: column;
       justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 11px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, filter 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f0c982, var(--gold-deep));
+      color: #090a0d;
+    }
+
+    .btn-primary:hover { filter: brightness(1.07); }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-ghost {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(229, 181, 103, 0.3);
+    }
+
+    .btn-ghost:hover {
+      background: var(--gold);
+      color: #090a0d;
+    }
+
+    .desktop-only { display: none; }
+
+    @media (min-width: 880px) {
+      .nav-links { display: flex; }
+      .desktop-only { display: inline-flex; }
+    }
+
+    /* Full-Bleed Cinematic Hero */
+    .hero {
+      position: relative;
+      min-height: clamp(580px, 84vh, 800px);
+      display: flex;
       align-items: center;
-      text-align: center;
-      padding: 24px;
+      overflow: hidden;
       border-bottom: 1px solid var(--border);
     }
 
-    .card-thumb .tag {
+    .hero-bg {
       position: absolute;
-      top: 14px;
-      left: 14px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 4px 10px;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      filter: brightness(0.62) saturate(1.08);
+      transform: scale(1.02);
+    }
+
+    .hero-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(9, 10, 13, 0.92) 0%, rgba(9, 10, 13, 0.72) 52%, rgba(9, 10, 13, 0.38) 100%),
+        linear-gradient(180deg, rgba(9, 10, 13, 0.35) 0%, rgba(9, 10, 13, 0.12) 50%, rgba(9, 10, 13, 0.96) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 80px 0 72px;
+      max-width: 720px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
       border-radius: 999px;
-      background: rgba(11, 12, 16, 0.75);
-      border: 1px solid rgba(229, 184, 105, 0.35);
-      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      background: rgba(9, 10, 13, 0.65);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--text);
     }
 
-    .card-thumb h3 {
+    .badge-gold {
+      border-color: rgba(229, 181, 103, 0.45);
+      color: var(--gold);
+      background: rgba(229, 181, 103, 0.14);
+    }
+
+    .dot-live {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+    }
+
+    .hero h1 {
       font-family: 'Instrument Serif', Georgia, serif;
-      font-size: 2rem;
+      font-size: clamp(3.1rem, 6.8vw, 5.2rem);
       font-weight: 400;
-      color: #f6f3ee;
-      letter-spacing: 0.01em;
+      line-height: 0.98;
+      letter-spacing: -0.015em;
+      margin-bottom: 20px;
     }
 
-    .card-thumb span {
-      font-size: 0.82rem;
-      color: #c8b698;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-top: 4px;
+    .hero h1 em {
+      color: var(--gold);
+      font-style: italic;
     }
 
-    .card-body {
-      padding: 22px;
+    .hero p.lead {
+      font-size: clamp(1rem, 1.5vw, 1.14rem);
+      color: #d6d3cb;
+      max-width: 56ch;
+      margin-bottom: 30px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .hero-cta .btn {
+      padding: 14px 26px;
+      font-size: 0.96rem;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(130px, 1fr));
+      gap: 18px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      max-width: 620px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-stats { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .stat span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 88px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-elev);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      flex: 1;
+      gap: 10px;
+      margin-bottom: 40px;
+      max-width: 660px;
     }
 
-    .card-body p {
+    .eyebrow {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .section-head h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(2.25rem, 4.8vw, 3.4rem);
+      font-weight: 400;
+      line-height: 1.04;
+    }
+
+    .section-head h2 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* Service Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 181, 103, 0.3);
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+    }
+
+    .card h3 {
+      font-size: 1.22rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
       color: var(--muted);
       font-size: 0.94rem;
     }
 
-    .btn {
-      margin-top: auto;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
       gap: 8px;
-      padding: 12px 18px;
-      border-radius: 10px;
-      background: var(--accent);
-      color: #0b0c10;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      transition: opacity 0.15s ease;
+      margin: 4px 0 8px;
     }
 
-    .btn:hover { opacity: 0.9; }
+    .check-list li {
+      font-size: 0.88rem;
+      color: #d7d8de;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
 
-    .placeholder-card {
-      border-style: dashed;
-      background: rgba(19, 21, 28, 0.5);
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 40px 24px;
+    .check-list li::before {
+      content: "✓";
+      color: var(--gold);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .card-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Portfolio Gallery */
+    .filter-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: none;
       color: var(--muted);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s;
     }
 
-    .placeholder-card strong {
-      color: var(--text);
+    .filter-btn.active {
+      background: var(--gold);
+      color: #090a0d;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .shot {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 3;
+      cursor: pointer;
+      group: true;
+    }
+
+    .shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .shot:hover img {
+      transform: scale(1.06);
+    }
+
+    .shot-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 42%, rgba(9, 10, 13, 0.92) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+
+    .shot-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      margin-bottom: 3px;
+    }
+
+    .shot-title {
       font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .shot-sub {
+      font-size: 0.82rem;
+      color: #c5c8d1;
+    }
+
+    /* Intro Portfolio-Building Offer Banner */
+    .offer-banner {
+      margin-top: 34px;
+      background: linear-gradient(135deg, rgba(229, 181, 103, 0.14) 0%, rgba(22, 25, 34, 0.95) 60%);
+      border: 1px solid rgba(229, 181, 103, 0.42);
+      border-radius: 22px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    @media (min-width: 820px) {
+      .offer-banner { grid-template-columns: 1.6fr auto; }
+    }
+
+    .offer-banner h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+      font-weight: 400;
+      line-height: 1.1;
+      margin: 8px 0 10px;
+    }
+
+    .offer-banner p {
+      color: #d6d3cb;
+      font-size: 0.96rem;
+      max-width: 64ch;
+    }
+
+    /* Service Area Chips */
+    .area-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .area-chip {
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .area-chip.highlight {
+      border-color: rgba(229, 181, 103, 0.45);
+      color: var(--gold);
+      background: var(--gold-soft);
+    }
+
+    /* Contact & Quote Grid */
+    .quote-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (min-width: 880px) {
+      .quote-grid { grid-template-columns: 0.95fr 1.25fr; }
+    }
+
+    .contact-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 20px;
+      border-radius: 15px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.15s, transform 0.15s;
+    }
+
+    .contact-item:hover {
+      border-color: var(--border-strong);
+      transform: translateX(3px);
+    }
+
+    .contact-item small {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .contact-item strong {
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .quote-form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      padding: 30px;
+    }
+
+    .quote-form-card h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 400;
+      margin-bottom: 4px;
+    }
+
+    .quote-form-card .sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 22px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 560px) {
+      .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    }
+
+    .form-row { display: grid; gap: 14px; }
+
+    .field label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
       margin-bottom: 6px;
     }
 
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: #0b0d12;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.93rem;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .field textarea { min-height: 105px; resize: vertical; }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 11px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 181, 103, 0.3);
+      font-size: 0.88rem;
+      color: #f3e4c6;
+      cursor: pointer;
+    }
+
+    .checkbox-row input { width: 17px; height: 17px; accent-color: var(--gold); }
+
+    .form-status {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 12px;
+      background: rgba(56, 193, 114, 0.12);
+      border: 1px solid rgba(56, 193, 114, 0.38);
+      color: #d6f5e3;
+      font-size: 0.9rem;
+    }
+
+    .form-status.show { display: block; }
+
+    /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 28px 0 42px;
+      padding: 36px 0;
       color: var(--muted);
       font-size: 0.86rem;
+    }
+
+    .footer-inner {
       display: flex;
       justify-content: space-between;
+      align-items: center;
       flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    /* Mobile Sticky CTA Bar */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 48;
+      background: rgba(9, 10, 13, 0.95);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-bar { display: none; }
+    }
+
+    /* Fullscreen Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(5, 6, 8, 0.93);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(1080px, 95vw);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       gap: 12px;
     }
+
+    .lightbox-inner img {
+      max-height: 78vh;
+      width: auto;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7);
+    }
+
+    .lightbox-caption {
+      text-align: center;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .lightbox-caption span {
+      color: var(--gold);
+      font-weight: 700;
+      margin-right: 8px;
+      text-transform: uppercase;
+      font-size: 0.76rem;
+      letter-spacing: 0.1em;
+    }
+
+    .lb-btn {
+      position: fixed;
+      background: rgba(20, 23, 30, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--text);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .lb-btn:hover { border-color: var(--gold); color: var(--gold); }
+    .lb-close { top: 18px; right: 18px; }
+    .lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <a class="brand" href="./">
-        <span class="brand-mark">K</span>
-        <span>Kinghorn Web Studio</span>
-      </a>
-      <span class="pill">Live Demo Showcase</span>
-    </header>
 
-    <section class="hero">
-      <span class="pill">Fast Turnaround • Mobile-First</span>
-      <h1>Clean, modern websites built for <em>local businesses</em>.</h1>
-      <p class="lead">
-        Live interactive previews designed to turn local Google &amp; Instagram visitors into booked appointments and phone calls.
-      </p>
-    </section>
-
-    <div class="section-title">Featured Live Demos</div>
-    <section class="grid">
-      <article class="card">
-        <div class="card-thumb">
-          <span class="tag">Barbershop Demo</span>
-          <h3>Crown &amp; Blade</h3>
-          <span>Est. 2018 • Heritage Grooming</span>
-        </div>
-        <div class="card-body">
-          <p>
-            High-converting barbershop website featuring live open/closed hours, tabbed service pricing, barber profiles, Google reviews, and an interactive appointment booking modal.
-          </p>
-          <a class="btn" href="./crown-and-blade/">Open Live Demo →</a>
-        </div>
-      </article>
-
-      <article class="card placeholder-card">
-        <strong>Next Client Demo</strong>
-        <p>Auto detailing, lawn care, real estate, or local service — custom built &amp; deployed live in minutes.</p>
-      </article>
-    </section>
-
-    <footer>
-      <span>© <span id="year"></span> Kinghorn Web Studio</span>
-      <span>Built for speed, mobile calls &amp; bookings.</span>
-    </footer>
+  <!-- Intro Portfolio-Building Offer Ribbon -->
+  <div class="promo-bar">
+    <strong>Portfolio-Building Rates Available:</strong> Discounted intro pricing for select Texoma &amp; DFW aerial, web revamp, and short-form video projects.
+    <a href="#quote" onclick="selectService('Intro Portfolio-Building Bundle')">Claim a spot →</a>
   </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">
+          <!-- Roofline K Mark inspired by Kinghorn Aerials -->
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <path d="M4 16L16 6L28 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11 25V13.5M11 19.5L20 13.5M14.5 17.5L21 25" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Kinghorn</strong>
+          <span>Aerial &amp; Creative Studio</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#aerial">Aerial Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#studio">Creative Studio</a></li>
+        <li><a href="#area">Texoma &amp; DFW</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:9036476432" class="btn btn-outline desktop-only">(903) 647-6432</a>
+        <a href="#quote" class="btn btn-primary">Request a Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Full-Bleed Aerial Hero -->
+  <header class="hero">
+    <div class="hero-bg">
+      <img src="./assets/twilight-pool-topdown.jpg" alt="Twilight top-down aerial photograph of a luxury backyard pool and lit stone patio in North Texas by Kinghorn Studio" fetchpriority="high" />
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badges">
+        <span class="badge badge-gold">FAA Part 107 Certified</span>
+        <span class="badge"><span class="dot-live"></span>Serving Texoma &amp; DFW</span>
+      </div>
+
+      <h1>Elevated <em>aerial imagery</em> &amp; modern creative studio.</h1>
+
+      <p class="lead">
+        Licensed drone photography and 4K video for real estate, construction, and commercial properties across Texoma &amp; Dallas-Fort Worth—backed by a creative studio built for website revamps and scroll-stopping short-form content.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#quote" class="btn btn-primary">Request a Free Quote</a>
+        <a href="#portfolio" class="btn btn-outline">View Aerial Work</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>Part 107</strong>
+          <span>FAA Licensed &amp; Compliant</span>
+        </div>
+        <div class="stat">
+          <strong>Texoma + DFW</strong>
+          <span>North Texas Coverage</span>
+        </div>
+        <div class="stat">
+          <strong>24–48 Hrs</strong>
+          <span>Fast Edited Delivery</span>
+        </div>
+        <div class="stat">
+          <strong>Intro Rates</strong>
+          <span>Portfolio-Building Deals</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Aerial Photography & Video (Primary) -->
+  <section id="aerial">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAA Part 107 Aerial Media</span>
+        <h2>Built to make properties and projects <em>stand out</em>.</h2>
+        <p>
+          Whether you're listing a lakefront home on Texoma, documenting a commercial build in DFW, or capturing twilight views that stop buyers mid-scroll—every flight is planned, legal, and color-graded to deliver.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/>
+            </svg>
+          </div>
+          <h3>Real Estate &amp; Twilight Aerials</h3>
+          <p>Showcase acreage, lake proximity, outdoor living spaces, and neighborhood layout with crisp daytime and blue-hour twilight aerials.</p>
+          <ul class="check-list">
+            <li>MLS-ready high-res edited photos</li>
+            <li>Golden-hour &amp; twilight exterior shoots</li>
+            <li>Smooth 4K listing flyover clips</li>
+          </ul>
+          <div class="card-foot">
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Real Estate Aerial Photography & Video')">Get Aerial Quote →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+            </svg>
+          </div>
+          <h3>Construction &amp; Site Progress</h3>
+          <p>Consistent recurring aerial updates for builders, developers, roofers, and contractors who need clear site documentation.</p>
+          <ul class="check-list">
+            <li>Weekly, bi-weekly, or milestone flyovers</li>
+            <li>Top-down lot &amp; roof visual overviews</li>
+            <li>Clean client &amp; investor progress galleries</li>
+          </ul>
+          <div class="card-foot">
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Construction Progress Aerials')">Get Site Quote →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <h3>Commercial &amp; Waterfront</h3>
+          <p>Eye-catching aerial visuals for marinas, resorts, commercial properties, land parcels, and local hospitality brands.</p>
+          <ul class="check-list">
+            <li>High-impact sunset &amp; coastal/lake shots</li>
+            <li>Web hero banners &amp; ad-ready visuals</li>
+            <li>FAA Part 107 commercial clearance</li>
+          </ul>
+          <div class="card-foot">
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Commercial / Waterfront Aerials')">Get Commercial Quote →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Aerial Portfolio Gallery -->
+  <section id="portfolio" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Aerial Work</span>
+        <h2>Captured by <em>Kinghorn Aerials</em>.</h2>
+        <p>Click any image to view full screen. Follow <a href="https://www.instagram.com/kinghornaerials/" target="_blank" rel="noopener" style="color:var(--gold); font-weight:600; text-decoration:none;">@kinghornaerials</a> on Instagram for new flights.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist">
+        <button class="filter-btn active" data-filter="all">All Shots</button>
+        <button class="filter-btn" data-filter="realestate">Real Estate &amp; Twilight</button>
+        <button class="filter-btn" data-filter="waterfront">Lake &amp; Waterfront</button>
+        <button class="filter-btn" data-filter="commercial">Coastal &amp; Commercial</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <figure class="shot" data-cat="realestate" data-idx="0">
+          <img src="./assets/twilight-pool-topdown.jpg" alt="Top-down twilight aerial view of custom resort-style pool, spa, rock slide, and putting green" loading="lazy" decoding="async" />
+          <figcaption class="shot-overlay">
+            <span class="shot-tag">Real Estate • Twilight</span>
+            <span class="shot-title">Luxury Backyard &amp; Pool Top-Down</span>
+            <span class="shot-sub">Overhead blue-hour architectural highlight</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot" data-cat="realestate" data-idx="1">
+          <img src="./assets/twilight-patio-estate.jpg" alt="Blue-hour aerial view of custom timber-framed patio, lit stone stairs, and outdoor kitchen" loading="lazy" decoding="async" />
+          <figcaption class="shot-overlay">
+            <span class="shot-tag">Real Estate • Exterior</span>
+            <span class="shot-title">Blue-Hour Patio &amp; Outdoor Living</span>
+            <span class="shot-sub">Warm exterior lighting balanced with dusk sky</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot" data-cat="waterfront" data-idx="2">
+          <img src="./assets/lake-texoma-golden.jpg" alt="Golden hour sunset aerial over Lake Texoma with boat silhouette and stone shoreline" loading="lazy" decoding="async" />
+          <figcaption class="shot-overlay">
+            <span class="shot-tag">Lake Texoma • Golden Hour</span>
+            <span class="shot-title">Sunset Horizon &amp; Shoreline</span>
+            <span class="shot-sub">Waterfront lifestyle &amp; marina perspective</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot" data-cat="commercial" data-idx="3">
+          <img src="./assets/coastal-pier-sunset.jpg" alt="Wide twilight aerial of illuminated Galveston coastal amusement pier at sunset" loading="lazy" decoding="async" />
+          <figcaption class="shot-overlay">
+            <span class="shot-tag">Commercial • Coastal</span>
+            <span class="shot-title">Illuminated Coastal Pier at Sunset</span>
+            <span class="shot-sub">Wide twilight hospitality &amp; attraction shot</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot" data-cat="waterfront" data-idx="4">
+          <img src="./assets/lake-texoma-dusk.jpg" alt="Pink and lavender dusk sky reflected across glassy Lake Texoma water with moored boat" loading="lazy" decoding="async" />
+          <figcaption class="shot-overlay">
+            <span class="shot-tag">Waterfront • Dusk</span>
+            <span class="shot-title">Glassy Dusk Over the Water</span>
+            <span class="shot-sub">Atmospheric twilight color grading</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot" data-cat="commercial" data-idx="5">
+          <img src="./assets/coastal-pier-twilight.jpg" alt="Angled twilight aerial of Ferris wheel and boardwalk lights reflecting over dark ocean water" loading="lazy" decoding="async" />
+          <figcaption class="shot-overlay">
+            <span class="shot-tag">Commercial • Night Aerial</span>
+            <span class="shot-title">Boardwalk Lights &amp; Reflections</span>
+            <span class="shot-sub">Low-light aerial detail &amp; color clarity</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Kinghorn Creative Studio (Web Revamps & Short-Form Content) -->
+  <section id="studio">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Kinghorn Creative Studio</span>
+        <h2>More than drone shots—we help you <em>win clients online</em>.</h2>
+        <p>
+          Great imagery only pays off when people actually see it and book you. Alongside aerial media, our creative studio builds fast websites and short-form video tailored for Texoma &amp; DFW realtors, builders, and local businesses.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/><path d="M12 18v2"/>
+            </svg>
+          </div>
+          <h3>Website Revamps &amp; Local Business Sites</h3>
+          <p>Turn outdated sites—or a bare Google profile—into a sharp, mobile-first website designed to generate phone calls, texts, and quote requests.</p>
+          <ul class="check-list">
+            <li>Mobile-first design built for speed &amp; local Google SEO</li>
+            <li>Interactive booking, click-to-call &amp; quote forms</li>
+            <li>Free custom preview mockup before you commit</li>
+            <li>Ideal for contractors, realtors, barbers, detailers &amp; local pros</li>
+          </ul>
+          <div class="card-foot">
+            <a href="./crown-and-blade/" class="btn btn-outline">View Live Demo Site</a>
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Website Revamp / Custom Site')">Request Web Quote →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+            </svg>
+          </div>
+          <h3>Short-Form Content (Reels, TikTok &amp; Shorts)</h3>
+          <p>High-retention vertical videos for realtors and local brands who want consistent reach on Instagram, TikTok, and YouTube Shorts without spending hours editing.</p>
+          <ul class="check-list">
+            <li>Property listing Reels (from drone footage, walkthroughs, or photos)</li>
+            <li>Clean captions, beat-synced pacing &amp; attention-grabbing hooks</li>
+            <li>Combine with an aerial shoot for a full listing media package</li>
+            <li>Single-project packs or monthly content retainers</li>
+          </ul>
+          <div class="card-foot">
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Short-Form Content (Reels / TikToks)')">Request Content Quote →</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Portfolio-Building Intro Pricing Callout -->
+      <div class="offer-banner">
+        <div>
+          <span class="badge badge-gold">Limited Introductory Offer</span>
+          <h3>Discounted portfolio-building rates for early Texoma &amp; DFW clients.</h3>
+          <p>
+            We're actively expanding our local portfolio across aerial shoots, website revamps, and short-form content. If you're open to letting us feature your finished project as a showcase piece, reach out now for <strong>significantly reduced portfolio-building pricing</strong>—same quality, fast turnaround, fraction of typical agency rates.
+          </p>
+        </div>
+        <div>
+          <a href="#quote" class="btn btn-primary" style="padding:15px 26px; white-space:nowrap;" onclick="selectService('Intro Portfolio-Building Bundle')">
+            Claim Portfolio Rate →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Service Area -->
+  <section id="area" class="section-alt">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:26px;">
+        <span class="eyebrow">Coverage Area</span>
+        <h2>Based in <em>Texoma</em>, serving all of <em>DFW</em>.</h2>
+        <p>On-location drone shoots across North Texas &amp; Southern Oklahoma—and website / short-form editing available both locally and remotely.</p>
+      </div>
+
+      <div class="area-wrap">
+        <span class="area-chip highlight">Lake Texoma</span>
+        <span class="area-chip highlight">Sherman &amp; Denison</span>
+        <span class="area-chip highlight">Dallas–Fort Worth (DFW)</span>
+        <span class="area-chip">McKinney</span>
+        <span class="area-chip">Frisco</span>
+        <span class="area-chip">Prosper</span>
+        <span class="area-chip">Celina</span>
+        <span class="area-chip">Plano &amp; Allen</span>
+        <span class="area-chip">Gainesville</span>
+        <span class="area-chip">Durant, OK</span>
+        <span class="area-chip">North Texas Surrounding Areas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Request a Quote & Contact -->
+  <section id="quote">
+    <div class="container">
+      <div class="quote-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:26px;">
+            <span class="eyebrow">Get Started</span>
+            <h2>Let's talk about your <em>next project</em>.</h2>
+            <p>Text, call, or drop a quick quote request. Most quotes go out the same day—and if you're interested in a website revamp, ask about a free custom preview.</p>
+          </div>
+
+          <div class="contact-cards">
+            <a class="contact-item" href="tel:9036476432">
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <small>Call or Text Anytime</small>
+                <strong>(903) 647-6432</strong>
+              </div>
+            </a>
+
+            <a class="contact-item" href="mailto:kinghornaerial@gmail.com">
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <div>
+                <small>Email</small>
+                <strong>kinghornaerial@gmail.com</strong>
+              </div>
+            </a>
+
+            <a class="contact-item" href="https://www.instagram.com/kinghornaerials/" target="_blank" rel="noopener">
+              <span class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              </span>
+              <div>
+                <small>Instagram</small>
+                <strong>@kinghornaerials</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="quote-form-card">
+          <h3>Request a Custom Quote</h3>
+          <p class="sub">No obligation—tell us what you need and we'll send back options fast.</p>
+
+          <form id="quoteForm" class="form-grid">
+            <div class="form-row">
+              <div class="field">
+                <label for="qName">Your Name</label>
+                <input id="qName" name="name" type="text" placeholder="Jordan Smith" required />
+              </div>
+              <div class="field">
+                <label for="qContact">Phone or Email</label>
+                <input id="qContact" name="contact" type="text" placeholder="(903) 555-0142 or email" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="qService">Service Needed</label>
+                <select id="qService" name="service" required>
+                  <option>Real Estate Aerial Photography &amp; Video</option>
+                  <option>Construction Progress Aerials</option>
+                  <option>Commercial / Waterfront Aerials</option>
+                  <option>Website Revamp / Custom Site</option>
+                  <option>Short-Form Content (Reels / TikToks)</option>
+                  <option>Intro Portfolio-Building Bundle</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="qLocation">City / Area</label>
+                <input id="qLocation" name="location" type="text" placeholder="e.g., Sherman, Lake Texoma, Frisco" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="qDetails">Project Details</label>
+              <textarea id="qDetails" name="details" placeholder="Tell us about your property, business website, or content goals + your ideal timeline..." required></textarea>
+            </div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="qIntroRate" name="intro_portfolio_rate" checked />
+              <span>I'm interested in discounted <strong>portfolio-building introductory rates</strong>.</span>
+            </label>
+
+            <button type="submit" id="submitBtn" class="btn btn-primary" style="width:100%; padding:14px;">
+              Send Quote Request →
+            </button>
+          </form>
+
+          <div id="formStatus" class="form-status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Kinghorn Studio • FAA Part 107 Certified • Texoma &amp; DFW</span>
+      <div class="footer-links">
+        <a href="tel:9036476432">(903) 647-6432</a>
+        <a href="mailto:kinghornaerial@gmail.com">kinghornaerial@gmail.com</a>
+        <a href="https://www.instagram.com/kinghornaerials/" target="_blank" rel="noopener">@kinghornaerials</a>
+        <a href="./crown-and-blade/">Sample Web Demo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-bar">
+    <a href="sms:9036476432" class="btn btn-outline">Text (903) 647-6432</a>
+    <a href="#quote" class="btn btn-primary">Request Quote</a>
+  </div>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <div class="lightbox-inner">
+      <img id="lbImg" src="" alt="" />
+      <div class="lightbox-caption" id="lbCaption"></div>
+    </div>
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Service pre-selection helper
+    function selectService(serviceName) {
+      const sel = document.getElementById('qService');
+      for (const opt of sel.options) {
+        if (opt.text.toLowerCase() === serviceName.toLowerCase()) {
+          sel.value = opt.value;
+          break;
+        }
+      }
+      if (serviceName.toLowerCase().includes('portfolio')) {
+        document.getElementById('qIntroRate').checked = true;
+      }
+    }
+
+    // Portfolio category filter
+    const shots = Array.from(document.querySelectorAll('.shot'));
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        shots.forEach(s => {
+          s.style.display = (filter === 'all' || s.dataset.cat === filter) ? 'block' : 'none';
+        });
+      });
+    });
+
+    // Fullscreen Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCaption = document.getElementById('lbCaption');
+    let currentIdx = 0;
+
+    function getVisibleShots() {
+      return shots.filter(s => s.style.display !== 'none');
+    }
+
+    function openLightbox(shotEl) {
+      const visible = getVisibleShots();
+      currentIdx = visible.indexOf(shotEl);
+      renderLightbox();
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
+    }
+
+    function renderLightbox() {
+      const visible = getVisibleShots();
+      if (!visible.length) return;
+      currentIdx = (currentIdx + visible.length) % visible.length;
+      const el = visible[currentIdx];
+      const img = el.querySelector('img');
+      const tag = el.querySelector('.shot-tag').textContent;
+      const title = el.querySelector('.shot-title').textContent;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCaption.innerHTML = `<span>${tag}</span>${title}`;
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+    }
+
+    shots.forEach(s => s.addEventListener('click', () => openLightbox(s)));
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
+    document.getElementById('lbPrev').addEventListener('click', () => { currentIdx--; renderLightbox(); });
+    document.getElementById('lbNext').addEventListener('click', () => { currentIdx++; renderLightbox(); });
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') { currentIdx--; renderLightbox(); }
+      if (e.key === 'ArrowRight') { currentIdx++; renderLightbox(); }
+    });
+
+    // Live Quote Form -> FormSubmit AJAX (delivers directly to kinghornaerial@gmail.com)
+    const quoteForm = document.getElementById('quoteForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formStatus = document.getElementById('formStatus');
+
+    quoteForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+
+      const name = document.getElementById('qName').value.trim();
+      const contact = document.getElementById('qContact').value.trim();
+      const service = document.getElementById('qService').value;
+      const location = document.getElementById('qLocation').value.trim() || 'Texoma / DFW';
+      const details = document.getElementById('qDetails').value.trim();
+      const introRate = document.getElementById('qIntroRate').checked ? 'Yes — requested portfolio-building intro rate' : 'Standard quote';
+
+      const smsBody = encodeURIComponent(`Hi Kinghorn Studio! Quote request from ${name} (${location}) for ${service}: ${details}`);
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/kinghornaerial@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            _subject: `New Kinghorn Studio Quote Request — ${service}`,
+            name,
+            contact,
+            service,
+            location,
+            intro_rate: introRate,
+            details
+          })
+        });
+
+        if (res.ok) {
+          formStatus.innerHTML = `
+            <strong>Quote request received!</strong> Thanks ${name}—we'll get back to you shortly.<br/>
+            Need a faster reply? <a href="sms:9036476432?body=${smsBody}" style="color:var(--gold); font-weight:700;">Tap here to text (903) 647-6432</a>.
+          `;
+          formStatus.classList.add('show');
+          quoteForm.reset();
+        } else {
+          throw new Error('Submission fallback');
+        }
+      } catch (err) {
+        const mailSubject = encodeURIComponent(`Quote Request: ${service}`);
+        const mailBody = encodeURIComponent(`Name: ${name}\nContact: ${contact}\nService: ${service}\nLocation: ${location}\nIntro Rate: ${introRate}\n\nDetails:\n${details}`);
+        formStatus.innerHTML = `
+          <strong>Almost sent!</strong> Tap either button to send your request directly:<br/>
+          <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="mailto:kinghornaerial@gmail.com?subject=${mailSubject}&body=${mailBody}" class="btn btn-primary" style="padding:8px 14px; font-size:0.84rem;">Send via Email</a>
+            <a href="sms:9036476432?body=${smsBody}" class="btn btn-outline" style="padding:8px 14px; font-size:0.84rem;">Send via Text</a>
+          </div>
+        `;
+        formStatus.classList.add('show');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Quote Request →';
+      }
+    });
   </script>
 </body>
 </html>
