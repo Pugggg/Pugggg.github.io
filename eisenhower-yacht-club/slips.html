@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slips &amp; Dockominiums — Eisenhower Yacht Club | Lake Texoma</title>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#283e4b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="eycHeader"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">Slips &amp; Lakeside Living</span>
+      <h1>400+ covered slips &amp; private <em>dockominiums</em>.</h1>
+      <p>Protected coves inside Eisenhower State Park—choose from monthly 24'–55' covered slips or privately owned improved slips and multi-level dockominiums.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="slip-switch" role="tablist" aria-label="Slips or Dockominiums">
+          <button class="slip-tab-btn active" data-slip-tab="dockos">Dockominiums for Sale (10)</button>
+          <button class="slip-tab-btn" data-slip-tab="rates">Monthly Slip Rates (24'–55')</button>
+        </div>
+
+        <!-- Tab 1: Dockominiums -->
+        <div class="slip-panel active" id="panel-dockos">
+          <div class="docko-grid" id="dockoGrid"></div>
+          <div class="docko-callout">
+            <p><strong>Viewings by Appointment Only:</strong> Call Lori directly at <strong>(903) 412-0010</strong> to tour available boathouse slips and multi-level dockominiums.</p>
+            <button class="btn btn-sand" onclick="eycOpenGeneralModal('Dockominium Viewing Request', 'Lori — (903) 412-0010')">Request Tour with Lori →</button>
+          </div>
+        </div>
+
+        <!-- Tab 2: Monthly Slip Rates -->
+        <div class="slip-panel" id="panel-rates">
+          <div class="rates-grid">
+            <div class="rate-box">
+              <h3>Covered Power Slips</h3>
+              <p class="sub">Monthly rental rates inside protected Eisenhower State Park coves.</p>
+              <table class="rate-table">
+                <tbody>
+                  <tr><td>24' Covered Power Slip</td><td>$270 / mo</td></tr>
+                  <tr><td>26' Covered Power Slip</td><td>$305 / mo</td></tr>
+                  <tr><td>32' Covered Power Slip</td><td>$405 / mo</td></tr>
+                  <tr><td>40' Covered Power Slip</td><td>$610 / mo</td></tr>
+                  <tr><td>42' Covered Power Slip</td><td>$640 / mo</td></tr>
+                  <tr><td>45' Covered Power Slip</td><td>$680 / mo</td></tr>
+                  <tr><td>50' Covered Power Slip</td><td>$755 / mo</td></tr>
+                  <tr><td>55' Covered Power Slip</td><td>$830 / mo</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="rate-box">
+              <h3>Sailboat Slips &amp; PWC</h3>
+              <p class="sub">Dedicated sailboat berths, jet ski spots &amp; monthly trailer storage.</p>
+              <table class="rate-table">
+                <tbody>
+                  <tr><td>24' Sailboat Slip</td><td>$235 / mo</td></tr>
+                  <tr><td>26' Sailboat Slip</td><td>$250 / mo</td></tr>
+                  <tr><td>32' Sailboat Slip</td><td>$270 / mo</td></tr>
+                  <tr><td>40' Sailboat Slip</td><td>$350 / mo</td></tr>
+                  <tr><td>50' Sailboat Slip</td><td>$435 / mo</td></tr>
+                  <tr><td>Jet Ski Spot</td><td>$65 / mo</td></tr>
+                </tbody>
+              </table>
+              <div class="utility-note">
+                <strong>Utilities &amp; Storage:</strong> Electricity is $5.00/month minimum. A $25.00 monthly water charge may apply to select slips. Affordable monthly trailer storage is also available at our FM 84 Boat Center.
+              </div>
+              <div style="margin-top:18px;">
+                <button class="btn btn-navy" style="width:100%;" onclick="eycOpenGeneralModal('Monthly Slip Inquiry', 'Marina Office — (903) 463-3999')">Check Slip Availability →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="eycFooter"></div>
+
+  <script src="./app.js"></script>
+  <script>
+    eycInitPage('slips');
+
+    const dockoGrid = document.getElementById('dockoGrid');
+    EYC_DOCKOS.forEach((d) => {
+      const card = document.createElement('article');
+      card.className = 'docko-card';
+      card.innerHTML = `
+        <div class="docko-img">
+          ${eycNoPhotoHTML('No Image Available', `Slip ${d.slip} • ${d.size} • Photos on Tour`)}
+        </div>
+        <div class="docko-body">
+          <div class="docko-top">
+            <h3>${d.title}</h3>
+            <span class="docko-price">${d.price}</span>
+          </div>
+          <p>${d.desc}</p>
+          <div class="docko-foot">
+            <button class="btn btn-outline-navy" style="width:100%; padding:9px 14px; font-size:0.84rem;">Schedule Viewing →</button>
+          </div>
+        </div>
+      `;
+      card.querySelector('button').addEventListener('click', () => {
+        eycOpenGeneralModal(`${d.title} (${d.price})`, 'Dockominium Viewings: Lori — (903) 412-0010 • ' + d.desc);
+      });
+      dockoGrid.appendChild(card);
+    });
+
+    document.querySelectorAll('.slip-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.slip-tab-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.slip-panel').forEach((p) => p.classList.remove('active'));
+        document.getElementById('panel-' + btn.dataset.slipTab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Locations — Eisenhower Yacht Club | Denison, TX</title>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#283e4b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="eycHeader"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">Visit Us on Lake Texoma</span>
+      <h1>Two convenient <em>Denison, TX</em> locations.</h1>
+      <p>Pull up to the marina inside Eisenhower State Park or visit our Boat Center Showroom on FM 84. Open Monday through Saturday, 8:00 AM – 5:00 PM.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="locations-grid">
+          <div class="loc-card">
+            <span class="loc-tag">Marina, Service &amp; Gas Dock</span>
+            <h3>Eisenhower Yacht Club</h3>
+            <p>2141 Park Road 20<br/>Denison, TX 75020<br/><em>Inside Eisenhower State Park</em></p>
+            <ul class="contact-list">
+              <li><span>Marina Office &amp; Service</span><a href="tel:9034633999">(903) 463-3999</a></li>
+              <li><span>Email</span><a href="mailto:eyc@eisenhoweryachtclub.com">eyc@eisenhoweryachtclub.com</a></li>
+            </ul>
+          </div>
+
+          <div class="loc-card">
+            <span class="loc-tag">Showroom &amp; Brokerage</span>
+            <h3>Eisenhower Boat Center</h3>
+            <p>5995 FM 84<br/>Denison, TX 75020<br/><em>New Sea Pro, Pre-Owned &amp; Trailer Storage</em></p>
+            <ul class="contact-list">
+              <li><span>Boat Sales (Aaron)</span><a href="tel:9033451931">(903) 345-1931</a></li>
+              <li><span>Dockominiums (Lori)</span><a href="tel:9034120010">(903) 412-0010</a></li>
+              <li><span>Yacht Brokerage (Blume)</span><a href="tel:9038148848">(903) 814-8848</a></li>
+            </ul>
+          </div>
+
+          <div class="loc-card">
+            <span class="loc-tag">Operating Hours</span>
+            <h3>Marina, Fuel &amp; Sales</h3>
+            <p>Consistent hours across our Marina Office, Gas Dock, and Boat Center Showroom.</p>
+            <ul class="contact-list">
+              <li><span>Monday – Saturday</span><strong>8:00 AM – 5:00 PM</strong></li>
+              <li><span>Sunday</span><strong>Closed</strong></li>
+            </ul>
+            <div style="margin-top:auto; padding-top:8px; display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://www.facebook.com/eisenhoweryachtclub/" target="_blank" rel="noopener" class="btn btn-outline-navy" style="flex:1;">Facebook ↗</a>
+              <a href="https://www.boattexoma.com/newsletter/" target="_blank" rel="noopener" class="btn btn-outline-navy" style="flex:1;">Newsletter ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel">
+          <div id="pageContactWrap">
+            <h3>Send Us a Message</h3>
+            <p class="sub">Questions about a boat listing, slip availability, dockominium tour, or marine service? Reach out below.</p>
+            <form id="pageContactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cName">Your Name</label>
+                  <input id="cName" type="text" placeholder="Jordan Brooks" required />
+                </div>
+                <div class="form-group">
+                  <label for="cPhone">Phone</label>
+                  <input id="cPhone" type="tel" placeholder="(903) 555-0192" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cEmail">Email</label>
+                  <input id="cEmail" type="email" placeholder="jordan@example.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="cDept">Department</label>
+                  <select id="cDept">
+                    <option>Boat &amp; Yacht Sales (Aaron / Blume)</option>
+                    <option>Dockominiums &amp; Improved Slips (Lori)</option>
+                    <option>Monthly Boat Slips &amp; Marina Office</option>
+                    <option>Marine Service &amp; Repair</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cMsg">How can we help?</label>
+                <textarea id="cMsg" rows="3" placeholder="Tell us about the boat, slip size, or service you're looking for..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-burgundy">Send Message →</button>
+            </form>
+          </div>
+
+          <div class="confirm-box" id="pageContactConfirm">
+            <div class="confirm-check">✓</div>
+            <h3>Message Ready!</h3>
+            <p id="pageContactSummary" style="color:var(--muted); margin:8px 0 12px;"></p>
+            <p style="font-size:0.82rem; color:var(--muted);">
+              (Preview demo mode: on the live site, this routes straight to the selected EYC department inbox.)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="eycFooter"></div>
+
+  <script src="./app.js"></script>
+  <script>
+    eycInitPage('contact');
+    document.getElementById('pageContactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const dept = document.getElementById('cDept').value;
+      document.getElementById('pageContactSummary').textContent =
+        `Thanks, ${name}! Your message for ${dept} is confirmed in this preview.`;
+      document.getElementById('pageContactWrap').style.display = 'none';
+      document.getElementById('pageContactConfirm').classList.add('show');
+    });
+  </script>
+</body>
+</html>

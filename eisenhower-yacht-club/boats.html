@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boats &amp; Yachts for Sale — Eisenhower Yacht Club | Lake Texoma</title>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#283e4b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="eycHeader"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">Current Boat &amp; Yacht Inventory</span>
+      <h1>New <em>Sea Pro</em> models &amp; curated <em>Lake Texoma</em> brokerage.</h1>
+      <p>Search and filter all 24 vessels available through Eisenhower Yacht Club Marina and our 5995 FM 84 Boat Center Showroom in Denison, TX.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="filter-shell">
+          <div class="filter-top">
+            <div class="pill-tabs" role="tablist" aria-label="Filter by condition">
+              <button class="pill-tab active" data-cond="all">All Boats (24)</button>
+              <button class="pill-tab" data-cond="new">New Sea Pro (6)</button>
+              <button class="pill-tab" data-cond="used">Pre-Owned &amp; Yachts (18)</button>
+            </div>
+            <div class="inventory-count" id="inventoryCount">Showing 24 of 24 boats</div>
+          </div>
+
+          <div class="filter-controls">
+            <input type="search" id="searchInput" placeholder="Search make, model, or year (e.g. Sea Ray, Sea Pro, Regal, Carver)..." aria-label="Search boats" />
+            <select id="typeFilter" aria-label="Filter by boat class">
+              <option value="all">All Boat Classes</option>
+              <option value="cruiser">Yachts &amp; Express Cruisers</option>
+              <option value="bay">Center Console &amp; Bay (Sea Pro)</option>
+              <option value="sport">Bowriders, Surf &amp; Sport</option>
+              <option value="houseboat">Houseboats &amp; Pontoons</option>
+            </select>
+            <select id="sortSelect" aria-label="Sort inventory">
+              <option value="price-desc">Sort: Price (High to Low)</option>
+              <option value="price-asc">Sort: Price (Low to High)</option>
+              <option value="year-desc">Sort: Year (Newest First)</option>
+              <option value="length-desc">Sort: Length (Longest First)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="boats-grid" id="boatsGrid"></div>
+
+        <div class="dealer-banner">
+          <div>
+            <span class="dealer-badge">Authorized Sea Pro Dealer • 5995 FM 84, Denison</span>
+            <h3>Boat Financing &amp; Private Showings</h3>
+            <p>Tour brand-new 2026 &amp; 2027 Sea Pro Bay and Sandbar models at our Boat Center Showroom or start your boat credit application online.</p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a
+              href="https://di0000000hq8reaw.my.site.com/creditApplication/s/creditapplication?varDealerNameAndId=EisenhowerYachtClub-001Qp00000Sl0MG&varIndirectOrCl=Indirect&varBoatOrRv=boat"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-burgundy"
+            >Credit Application →</a>
+            <a href="tel:9033451931" class="btn btn-outline-navy">Call Sales: (903) 345-1931</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="eycFooter"></div>
+
+  <script src="./app.js"></script>
+  <script>
+    eycInitPage('boats');
+
+    let currentCond = 'all';
+    const boatsGrid = document.getElementById('boatsGrid');
+    const countEl = document.getElementById('inventoryCount');
+    const searchInput = document.getElementById('searchInput');
+    const typeFilter = document.getElementById('typeFilter');
+    const sortSelect = document.getElementById('sortSelect');
+
+    function renderBoats() {
+      const q = searchInput.value.trim().toLowerCase();
+      const type = typeFilter.value;
+      const sort = sortSelect.value;
+
+      const list = EYC_BOATS.filter((b) => {
+        if (currentCond !== 'all' && b.condition !== currentCond) return false;
+        if (type !== 'all' && b.type !== type) return false;
+        if (q && !(b.title + ' ' + b.specs + ' ' + b.location).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (sort === 'price-desc') return b.price - a.price;
+        if (sort === 'price-asc') return a.price - b.price;
+        if (sort === 'year-desc') return b.year - a.year || b.price - a.price;
+        if (sort === 'length-desc') return b.length - a.length;
+        return 0;
+      });
+
+      countEl.textContent = `Showing ${list.length} of ${EYC_BOATS.length} boats`;
+      boatsGrid.innerHTML = '';
+
+      if (!list.length) {
+        boatsGrid.innerHTML = `
+          <div style="grid-column:1/-1; text-align:center; padding:44px 20px; background:#fff; border:1px solid var(--border); border-radius:16px;">
+            <strong style="color:var(--navy); font-size:1.1rem;">No boats matched that filter.</strong>
+            <p style="color:var(--muted); margin-top:6px;">Try clearing your search or switching boat classes.</p>
+          </div>
+        `;
+        return;
+      }
+
+      list.forEach((boat) => boatsGrid.appendChild(eycBuildBoatCard(boat)));
+    }
+
+    document.querySelectorAll('.pill-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pill-tab').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCond = btn.dataset.cond;
+        renderBoats();
+      });
+    });
+
+    searchInput.addEventListener('input', renderBoats);
+    typeFilter.addEventListener('change', renderBoats);
+    sortSelect.addEventListener('change', renderBoats);
+    renderBoats();
+  </script>
+</body>
+</html>
