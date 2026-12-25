@@ -41,15 +41,38 @@
       margin: 0 auto;
     }
 
-    /* Demo Preview Top Ribbon */
+    /* Demo Preview Top Ribbon with Back Arrow */
     .demo-banner {
       background: linear-gradient(90deg, #b98635, #e2ba73, #b98635);
       color: #11100e;
-      text-align: center;
       padding: 8px 14px;
       font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .demo-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #11100e;
+      color: #e2ba73;
+      text-decoration: none;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .demo-back-link:hover {
+      background: #231f19;
+      transform: translateX(-2px);
     }
 
     /* Navigation */
@@ -733,7 +756,8 @@
 </head>
 <body>
   <div class="demo-banner">
-    LIVE WEBSITE PREVIEW — Custom Demo Built by Kinghorn Web Studio
+    <a href="../" class="demo-back-link">← Back to Kinghorn Studio</a>
+    <span>LIVE WEBSITE PREVIEW — Custom Demo Built by Kinghorn Studio</span>
   </div>
 
   <nav>
