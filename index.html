@@ -4,14 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kinghorn Studio — FAA Part 107 Aerial Photography &amp; Creative Studio | Texoma &amp; DFW</title>
-  <meta name="description" content="FAA Part 107 certified aerial photography and drone video across Texoma and DFW (North Texas) for real estate, construction, and commercial projects—plus website revamps and short-form content." />
+  <meta name="description" content="FAA Part 107 certified aerial photography and drone video across Texoma, DFW, and beyond for residential real estate, commercial sites, recurring projects, and yacht listings—plus website revamps and short-form content." />
   <link rel="canonical" href="https://kinghornstudio.com/" />
+
+  <!-- Custom Geometric House-K Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0d'/%3E%3Cpath d='M16 14h11v18l-11 8V14z' fill='%23e5b567'/%3E%3Cpath d='M16 45L45 14h9L24 46l-8 5v-6z' fill='%23e5b567'/%3E%3Cpath d='M33 34l17 17h-9L29 38l4-4z' fill='%23e5b567'/%3E%3Crect x='29.5' y='44' width='3.2' height='3.2' fill='%23e5b567'/%3E%3Crect x='33.8' y='44' width='3.2' height='3.2' fill='%23e5b567'/%3E%3Crect x='29.5' y='48.3' width='3.2' height='3.2' fill='%23e5b567'/%3E%3Crect x='33.8' y='48.3' width='3.2' height='3.2' fill='%23e5b567'/%3E%3C/svg%3E" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kinghornstudio.com/" />
   <meta property="og:title" content="Kinghorn Studio — Aerial Photography &amp; Creative Studio | Texoma &amp; DFW" />
-  <meta property="og:description" content="FAA Part 107 drone imagery for construction, real estate &amp; commercial properties—plus custom website revamps and short-form content in Texoma &amp; DFW." />
+  <meta property="og:description" content="FAA Part 107 drone imagery for residential real estate, commercial, construction &amp; yacht listings—plus custom website revamps and short-form content across Texoma, DFW &amp; beyond." />
   <meta property="og:image" content="https://kinghornstudio.com/assets/twilight-pool-topdown.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -32,8 +35,9 @@
     "areaServed": [
       "Texoma",
       "Lake Texoma",
-      "Sherman, TX",
       "Denison, TX",
+      "Sherman, TX",
+      "Durant, OK",
       "McKinney, TX",
       "Frisco, TX",
       "Plano, TX",
@@ -42,9 +46,10 @@
     ],
     "serviceType": [
       "FAA Part 107 Aerial Photography",
-      "Real Estate Drone Imagery",
-      "Construction Progress Aerials",
-      "Commercial Drone Video",
+      "Residential Aerial Photography",
+      "Commercial & Construction Aerials",
+      "Recurring Site Progress Aerials",
+      "Yacht & Marine Listing Aerials",
       "Website Revamps & Web Design",
       "Short-Form Video Content"
     ]
@@ -61,7 +66,7 @@
       --bg-elev: #111319;
       --bg-card: #161922;
       --border: rgba(255, 255, 255, 0.09);
-      --border-strong: rgba(229, 181, 103, 0.34);
+      --border-strong: rgba(229, 181, 103, 0.36);
       --text: #f5f3ee;
       --muted: #9fa5b4;
       --gold: #e5b567;
@@ -93,7 +98,7 @@
       margin: 0 auto;
     }
 
-    /* Promo / Portfolio-Building Banner */
+    /* Intro Portfolio-Building Banner */
     .promo-bar {
       background: linear-gradient(90deg, #1b1710 0%, #272014 50%, #1b1710 100%);
       border-bottom: 1px solid rgba(229, 181, 103, 0.28);
@@ -121,7 +126,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(9, 10, 13, 0.82);
+      background: rgba(9, 10, 13, 0.84);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -130,7 +135,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 0;
+      padding: 13px 0;
       gap: 16px;
     }
 
@@ -143,11 +148,11 @@
     }
 
     .brand-mark {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: linear-gradient(145deg, rgba(229, 181, 103, 0.2), rgba(229, 181, 103, 0.04));
-      border: 1px solid rgba(229, 181, 103, 0.42);
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(145deg, rgba(229, 181, 103, 0.18), rgba(229, 181, 103, 0.04));
+      border: 1px solid rgba(229, 181, 103, 0.44);
       display: grid;
       place-items: center;
       color: var(--gold);
@@ -290,7 +295,7 @@
       position: relative;
       z-index: 2;
       padding: 80px 0 72px;
-      max-width: 720px;
+      max-width: 730px;
     }
 
     .hero-badges {
@@ -346,7 +351,7 @@
     .hero p.lead {
       font-size: clamp(1rem, 1.5vw, 1.14rem);
       color: #d6d3cb;
-      max-width: 56ch;
+      max-width: 58ch;
       margin-bottom: 30px;
     }
 
@@ -368,7 +373,7 @@
       gap: 18px;
       padding-top: 24px;
       border-top: 1px solid rgba(255, 255, 255, 0.14);
-      max-width: 620px;
+      max-width: 660px;
     }
 
     @media (min-width: 640px) {
@@ -403,7 +408,7 @@
       flex-direction: column;
       gap: 10px;
       margin-bottom: 40px;
-      max-width: 660px;
+      max-width: 680px;
     }
 
     .eyebrow {
@@ -431,17 +436,17 @@
       font-size: 1rem;
     }
 
-    /* Service Cards */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 20px;
-    }
-
+    /* Grids & Cards */
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 22px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
     }
 
     .card {
@@ -513,34 +518,166 @@
       gap: 10px;
     }
 
-    /* Portfolio Gallery */
-    .filter-bar {
-      display: inline-flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 6px;
+    /* Expandable Portfolio Folders */
+    .folders-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .folder-card {
+      position: relative;
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: 13px;
-      margin-bottom: 28px;
-    }
-
-    .filter-btn {
-      background: transparent;
-      border: none;
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 600;
-      padding: 9px 15px;
-      border-radius: 9px;
+      border-radius: 18px;
+      overflow: hidden;
       cursor: pointer;
-      transition: all 0.15s;
+      text-align: left;
+      color: var(--text);
+      font-family: inherit;
+      padding: 0;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .filter-btn.active {
+    .folder-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+
+    .folder-card.active {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px var(--gold), 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .folder-tab-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.03);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+    }
+
+    .folder-tab-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .folder-cover {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #0b0d12;
+    }
+
+    .folder-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .folder-card:hover .folder-cover img {
+      transform: scale(1.06);
+    }
+
+    .folder-cover::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 35%, rgba(9, 10, 13, 0.82) 100%);
+    }
+
+    .folder-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .folder-body-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .folder-body h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    .folder-chevron {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 181, 103, 0.3);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 0.9rem;
+      transition: transform 0.25s ease, background 0.2s ease, color 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .folder-card.active .folder-chevron {
+      transform: rotate(180deg);
       background: var(--gold);
       color: #090a0d;
+    }
+
+    .folder-body p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Expanded Folder Drawer */
+    .folder-drawer {
+      display: none;
+      margin-top: 26px;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      padding: 28px;
+      animation: drawerIn 0.25s ease;
+    }
+
+    .folder-drawer.open { display: block; }
+
+    @keyframes drawerIn {
+      from { opacity: 0; transform: translateY(-8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-header h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 1.9rem;
+      font-weight: 400;
+    }
+
+    .drawer-header p {
+      color: var(--muted);
+      font-size: 0.9rem;
     }
 
     .gallery-grid {
@@ -557,7 +694,6 @@
       border: 1px solid var(--border);
       aspect-ratio: 4 / 3;
       cursor: pointer;
-      group: true;
     }
 
     .shot img {
@@ -732,11 +868,11 @@
       gap: 14px;
     }
 
-    @media (min-width: 560px) {
-      .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    }
-
     .form-row { display: grid; gap: 14px; }
+
+    @media (min-width: 560px) {
+      .form-row { grid-template-columns: 1fr 1fr; }
+    }
 
     .field label {
       display: block;
@@ -746,6 +882,19 @@
       letter-spacing: 0.08em;
       color: var(--muted);
       margin-bottom: 6px;
+    }
+
+    .req-star {
+      color: var(--gold);
+      margin-left: 3px;
+    }
+
+    .opt-note {
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0;
+      opacity: 0.7;
+      margin-left: 4px;
     }
 
     .field input,
@@ -920,8 +1069,8 @@
 
   <!-- Intro Portfolio-Building Offer Ribbon -->
   <div class="promo-bar">
-    <strong>Portfolio-Building Rates Available:</strong> Discounted intro pricing for select Texoma &amp; DFW aerial, web revamp, and short-form video projects.
-    <a href="#quote" onclick="selectService('Intro Portfolio-Building Bundle')">Claim a spot →</a>
+    <strong>Portfolio-Building Rates Available:</strong> Discounted intro pricing for select aerial, website revamp, and short-form video projects.
+    <a href="#quote" onclick="selectService('Other', true)">Claim a spot →</a>
   </div>
 
   <!-- Navigation -->
@@ -929,10 +1078,15 @@
     <div class="container nav-inner">
       <a class="brand" href="#">
         <span class="brand-mark" aria-hidden="true">
-          <!-- Roofline K Mark inspired by Kinghorn Aerials -->
-          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
-            <path d="M4 16L16 6L28 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M11 25V13.5M11 19.5L20 13.5M14.5 17.5L21 25" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Isolated Geometric House-K Logo Mark -->
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <path d="M13 11h12v20L13 40V11z" fill="currentColor"/>
+            <path d="M13 44L47 11h10L23 45l-10 7v-8z" fill="currentColor"/>
+            <path d="M34 34l20 18h-10L29 38l5-4z" fill="currentColor"/>
+            <rect x="29" y="45" width="3.8" height="3.8" fill="currentColor"/>
+            <rect x="34.2" y="45" width="3.8" height="3.8" fill="currentColor"/>
+            <rect x="29" y="50.2" width="3.8" height="3.8" fill="currentColor"/>
+            <rect x="34.2" y="50.2" width="3.8" height="3.8" fill="currentColor"/>
           </svg>
         </span>
         <span class="brand-text">
@@ -945,7 +1099,7 @@
         <li><a href="#aerial">Aerial Services</a></li>
         <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#studio">Creative Studio</a></li>
-        <li><a href="#area">Texoma &amp; DFW</a></li>
+        <li><a href="#area">Coverage</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -958,23 +1112,23 @@
   <!-- Full-Bleed Aerial Hero -->
   <header class="hero">
     <div class="hero-bg">
-      <img src="./assets/twilight-pool-topdown.jpg" alt="Twilight top-down aerial photograph of a luxury backyard pool and lit stone patio in North Texas by Kinghorn Studio" fetchpriority="high" />
+      <img src="./assets/twilight-pool-topdown.jpg" alt="Overhead aerial photograph of a luxury backyard pool and custom stone patio by Kinghorn Studio" fetchpriority="high" />
     </div>
     <div class="container hero-content">
       <div class="hero-badges">
         <span class="badge badge-gold">FAA Part 107 Certified</span>
-        <span class="badge"><span class="dot-live"></span>Serving Texoma &amp; DFW</span>
+        <span class="badge"><span class="dot-live"></span>Texoma, DFW &amp; Beyond</span>
       </div>
 
       <h1>Elevated <em>aerial imagery</em> &amp; modern creative studio.</h1>
 
       <p class="lead">
-        Licensed drone photography and 4K video for real estate, construction, and commercial properties across Texoma &amp; Dallas-Fort Worth—backed by a creative studio built for website revamps and scroll-stopping short-form content.
+        Licensed drone photography and 4K video for residential real estate, commercial projects, recurring site updates, and yacht listings—paired with a creative studio built for website revamps and scroll-stopping short-form content.
       </p>
 
       <div class="hero-cta">
         <a href="#quote" class="btn btn-primary">Request a Free Quote</a>
-        <a href="#portfolio" class="btn btn-outline">View Aerial Work</a>
+        <a href="#portfolio" class="btn btn-outline">Explore Portfolio</a>
       </div>
 
       <div class="hero-stats">
@@ -983,12 +1137,12 @@
           <span>FAA Licensed &amp; Compliant</span>
         </div>
         <div class="stat">
-          <strong>Texoma + DFW</strong>
-          <span>North Texas Coverage</span>
+          <strong>Texoma &amp; DFW</strong>
+          <span>Open to Travel — Just Ask</span>
         </div>
         <div class="stat">
-          <strong>24–48 Hrs</strong>
-          <span>Fast Edited Delivery</span>
+          <strong>Creative Studio</strong>
+          <span>Web Revamps &amp; Short-Form</span>
         </div>
         <div class="stat">
           <strong>Intro Rates</strong>
@@ -1003,28 +1157,28 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">FAA Part 107 Aerial Media</span>
-        <h2>Built to make properties and projects <em>stand out</em>.</h2>
+        <h2>Built to make properties, vessels, and projects <em>stand out</em>.</h2>
         <p>
-          Whether you're listing a lakefront home on Texoma, documenting a commercial build in DFW, or capturing twilight views that stop buyers mid-scroll—every flight is planned, legal, and color-graded to deliver.
+          Whether you're marketing a home on Lake Texoma, listing a yacht on the water, or tracking a commercial build in DFW—every flight is legally cleared, thoughtfully framed, and color-graded to deliver.
         </p>
       </div>
 
-      <div class="grid-3">
+      <div class="grid-2">
         <article class="card">
           <div class="card-icon" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/>
             </svg>
           </div>
-          <h3>Real Estate &amp; Twilight Aerials</h3>
-          <p>Showcase acreage, lake proximity, outdoor living spaces, and neighborhood layout with crisp daytime and blue-hour twilight aerials.</p>
+          <h3>Residential &amp; Real Estate Aerials</h3>
+          <p>Showcase acreage, lake proximity, pools, outdoor living spaces, and neighborhood context with crisp MLS-ready stills and 4K flyovers.</p>
           <ul class="check-list">
-            <li>MLS-ready high-res edited photos</li>
-            <li>Golden-hour &amp; twilight exterior shoots</li>
-            <li>Smooth 4K listing flyover clips</li>
+            <li>High-resolution edited listing photography</li>
+            <li>Acreage, shoreline &amp; property overview angles</li>
+            <li>Smooth 4K exterior reveal clips for listings &amp; social</li>
           </ul>
           <div class="card-foot">
-            <a href="#quote" class="btn btn-ghost" onclick="selectService('Real Estate Aerial Photography & Video')">Get Aerial Quote →</a>
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Residential Aerial')">Request Residential Quote →</a>
           </div>
         </article>
 
@@ -1034,15 +1188,36 @@
               <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
             </svg>
           </div>
-          <h3>Construction &amp; Site Progress</h3>
-          <p>Consistent recurring aerial updates for builders, developers, roofers, and contractors who need clear site documentation.</p>
+          <h3>Commercial &amp; Recurring Aerials</h3>
+          <p>Consistent visual documentation for builders, developers, commercial properties, hospitality venues, and ongoing construction sites.</p>
           <ul class="check-list">
-            <li>Weekly, bi-weekly, or milestone flyovers</li>
-            <li>Top-down lot &amp; roof visual overviews</li>
-            <li>Clean client &amp; investor progress galleries</li>
+            <li>Weekly, bi-weekly, or milestone site progress flights</li>
+            <li>Commercial buildings, marinas &amp; land parcels</li>
+            <li>FAA Part 107 commercial clearance for every shoot</li>
           </ul>
           <div class="card-foot">
-            <a href="#quote" class="btn btn-ghost" onclick="selectService('Construction Progress Aerials')">Get Site Quote →</a>
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Commercial Aerial')">Commercial Quote →</a>
+            <a href="#quote" class="btn btn-outline" onclick="selectService('Recurring Aerial')">Recurring Flights</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 20c2 0 3-1 5-1s3 1 5 1 3-1 5-1 3 1 5 1"/>
+              <path d="M4 17l2-7h12l2 7"/>
+              <path d="M9 10V6h6v4"/>
+            </svg>
+          </div>
+          <h3>Yacht &amp; Marine Listings</h3>
+          <p>Elevate boat and yacht broker listings with dynamic over-the-water aerial photography and smooth tracking passes that sell the lifestyle.</p>
+          <ul class="check-list">
+            <li>Clean top-down deck layout &amp; profile angles</li>
+            <li>On-the-water cruising &amp; open-lake tracking footage</li>
+            <li>Ideal for Lake Texoma, marinas &amp; coastal yacht brokers</li>
+          </ul>
+          <div class="card-foot">
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Commercial Aerial')">Request Yacht Quote →</a>
           </div>
         </article>
 
@@ -1052,91 +1227,103 @@
               <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
             </svg>
           </div>
-          <h3>Commercial &amp; Waterfront</h3>
-          <p>Eye-catching aerial visuals for marinas, resorts, commercial properties, land parcels, and local hospitality brands.</p>
+          <h3>Custom &amp; Destination Shoots</h3>
+          <p>Have a unique property, waterfront resort, ranch, or out-of-area shoot in mind? Tell us the vision and we'll build a tailored flight plan.</p>
           <ul class="check-list">
-            <li>High-impact sunset &amp; coastal/lake shots</li>
-            <li>Web hero banners &amp; ad-ready visuals</li>
-            <li>FAA Part 107 commercial clearance</li>
+            <li>Web hero visuals &amp; brand campaign assets</li>
+            <li>Waterfront, ranch &amp; large-acreage coverage</li>
+            <li>Flexible travel beyond Texoma &amp; DFW—just ask</li>
           </ul>
           <div class="card-foot">
-            <a href="#quote" class="btn btn-ghost" onclick="selectService('Commercial / Waterfront Aerials')">Get Commercial Quote →</a>
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Other')">Ask About a Custom Shoot →</a>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Section 2: Aerial Portfolio Gallery -->
+  <!-- Section 2: Expandable 3-Folder Portfolio -->
   <section id="portfolio" class="section-alt">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Selected Aerial Work</span>
-        <h2>Captured by <em>Kinghorn Aerials</em>.</h2>
-        <p>Click any image to view full screen. Follow <a href="https://www.instagram.com/kinghornaerials/" target="_blank" rel="noopener" style="color:var(--gold); font-weight:600; text-decoration:none;">@kinghornaerials</a> on Instagram for new flights.</p>
+        <h2>Browse by <em>collection</em>.</h2>
+        <p>Click any folder below to expand the gallery. Follow <a href="https://www.instagram.com/kinghornaerials/" target="_blank" rel="noopener" style="color:var(--gold); font-weight:600; text-decoration:none;">@kinghornaerials</a> for new flights as they drop.</p>
       </div>
 
-      <div class="filter-bar" role="tablist">
-        <button class="filter-btn active" data-filter="all">All Shots</button>
-        <button class="filter-btn" data-filter="realestate">Real Estate &amp; Twilight</button>
-        <button class="filter-btn" data-filter="waterfront">Lake &amp; Waterfront</button>
-        <button class="filter-btn" data-filter="commercial">Coastal &amp; Commercial</button>
+      <!-- 3 Niche Folders -->
+      <div class="folders-grid" role="tablist" aria-label="Portfolio collections">
+        <button class="folder-card" data-folder="realestate" aria-expanded="false">
+          <div class="folder-tab-bar">
+            <span class="folder-tab-left">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              Folder 01
+            </span>
+            <span>2 Photos</span>
+          </div>
+          <div class="folder-cover">
+            <img src="./assets/twilight-pool-topdown.jpg" alt="Real Estate aerial collection cover" loading="lazy" decoding="async" />
+          </div>
+          <div class="folder-body">
+            <div class="folder-body-top">
+              <h3>Real Estate</h3>
+              <span class="folder-chevron">↓</span>
+            </div>
+            <p>Residential estates, luxury pools, outdoor living &amp; architectural overviews.</p>
+          </div>
+        </button>
+
+        <button class="folder-card" data-folder="commercial" aria-expanded="false">
+          <div class="folder-tab-bar">
+            <span class="folder-tab-left">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              Folder 02
+            </span>
+            <span>2 Photos</span>
+          </div>
+          <div class="folder-cover">
+            <img src="./assets/coastal-pier-sunset.jpg" alt="Commercial aerial collection cover" loading="lazy" decoding="async" />
+          </div>
+          <div class="folder-body">
+            <div class="folder-body-top">
+              <h3>Commercial</h3>
+              <span class="folder-chevron">↓</span>
+            </div>
+            <p>Hospitality, coastal attractions, venues &amp; high-impact commercial views (Galveston).</p>
+          </div>
+        </button>
+
+        <button class="folder-card" data-folder="adventure" aria-expanded="false">
+          <div class="folder-tab-bar">
+            <span class="folder-tab-left">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              Folder 03
+            </span>
+            <span>2 Photos • Expanding</span>
+          </div>
+          <div class="folder-cover">
+            <img src="./assets/lake-texoma-golden.jpg" alt="Adventure aerial collection cover" loading="lazy" decoding="async" />
+          </div>
+          <div class="folder-body">
+            <div class="folder-body-top">
+              <h3>Adventure</h3>
+              <span class="folder-chevron">↓</span>
+            </div>
+            <p>Lake Texoma boats, open horizons &amp; travel aerials (San Diego series coming soon).</p>
+          </div>
+        </button>
       </div>
 
-      <div class="gallery-grid" id="galleryGrid">
-        <figure class="shot" data-cat="realestate" data-idx="0">
-          <img src="./assets/twilight-pool-topdown.jpg" alt="Top-down twilight aerial view of custom resort-style pool, spa, rock slide, and putting green" loading="lazy" decoding="async" />
-          <figcaption class="shot-overlay">
-            <span class="shot-tag">Real Estate • Twilight</span>
-            <span class="shot-title">Luxury Backyard &amp; Pool Top-Down</span>
-            <span class="shot-sub">Overhead blue-hour architectural highlight</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-cat="realestate" data-idx="1">
-          <img src="./assets/twilight-patio-estate.jpg" alt="Blue-hour aerial view of custom timber-framed patio, lit stone stairs, and outdoor kitchen" loading="lazy" decoding="async" />
-          <figcaption class="shot-overlay">
-            <span class="shot-tag">Real Estate • Exterior</span>
-            <span class="shot-title">Blue-Hour Patio &amp; Outdoor Living</span>
-            <span class="shot-sub">Warm exterior lighting balanced with dusk sky</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-cat="waterfront" data-idx="2">
-          <img src="./assets/lake-texoma-golden.jpg" alt="Golden hour sunset aerial over Lake Texoma with boat silhouette and stone shoreline" loading="lazy" decoding="async" />
-          <figcaption class="shot-overlay">
-            <span class="shot-tag">Lake Texoma • Golden Hour</span>
-            <span class="shot-title">Sunset Horizon &amp; Shoreline</span>
-            <span class="shot-sub">Waterfront lifestyle &amp; marina perspective</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-cat="commercial" data-idx="3">
-          <img src="./assets/coastal-pier-sunset.jpg" alt="Wide twilight aerial of illuminated Galveston coastal amusement pier at sunset" loading="lazy" decoding="async" />
-          <figcaption class="shot-overlay">
-            <span class="shot-tag">Commercial • Coastal</span>
-            <span class="shot-title">Illuminated Coastal Pier at Sunset</span>
-            <span class="shot-sub">Wide twilight hospitality &amp; attraction shot</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-cat="waterfront" data-idx="4">
-          <img src="./assets/lake-texoma-dusk.jpg" alt="Pink and lavender dusk sky reflected across glassy Lake Texoma water with moored boat" loading="lazy" decoding="async" />
-          <figcaption class="shot-overlay">
-            <span class="shot-tag">Waterfront • Dusk</span>
-            <span class="shot-title">Glassy Dusk Over the Water</span>
-            <span class="shot-sub">Atmospheric twilight color grading</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-cat="commercial" data-idx="5">
-          <img src="./assets/coastal-pier-twilight.jpg" alt="Angled twilight aerial of Ferris wheel and boardwalk lights reflecting over dark ocean water" loading="lazy" decoding="async" />
-          <figcaption class="shot-overlay">
-            <span class="shot-tag">Commercial • Night Aerial</span>
-            <span class="shot-title">Boardwalk Lights &amp; Reflections</span>
-            <span class="shot-sub">Low-light aerial detail &amp; color clarity</span>
-          </figcaption>
-        </figure>
+      <!-- Expandable Drawer -->
+      <div class="folder-drawer" id="folderDrawer" aria-live="polite">
+        <div class="drawer-header">
+          <div>
+            <h3 id="drawerTitle">Collection</h3>
+            <p id="drawerDesc">Click any image to view full screen.</p>
+          </div>
+          <button class="btn btn-outline" id="closeDrawerBtn" style="padding:8px 14px; font-size:0.84rem;">Close Folder ×</button>
+        </div>
+        <div class="gallery-grid" id="drawerGrid"></div>
       </div>
     </div>
   </section>
@@ -1148,7 +1335,7 @@
         <span class="eyebrow">Kinghorn Creative Studio</span>
         <h2>More than drone shots—we help you <em>win clients online</em>.</h2>
         <p>
-          Great imagery only pays off when people actually see it and book you. Alongside aerial media, our creative studio builds fast websites and short-form video tailored for Texoma &amp; DFW realtors, builders, and local businesses.
+          Great imagery works best when it lives on a fast website and shows up in front of local buyers. Alongside aerial media, our creative studio builds website revamps and short-form video for realtors, builders, and local businesses.
         </p>
       </div>
 
@@ -1160,16 +1347,16 @@
             </svg>
           </div>
           <h3>Website Revamps &amp; Local Business Sites</h3>
-          <p>Turn outdated sites—or a bare Google profile—into a sharp, mobile-first website designed to generate phone calls, texts, and quote requests.</p>
+          <p>Turn an outdated site—or a bare Google profile—into a sharp, mobile-first website designed to generate phone calls, texts, and quote requests.</p>
           <ul class="check-list">
-            <li>Mobile-first design built for speed &amp; local Google SEO</li>
+            <li>Mobile-first design built for speed &amp; local Google search</li>
             <li>Interactive booking, click-to-call &amp; quote forms</li>
             <li>Free custom preview mockup before you commit</li>
             <li>Ideal for contractors, realtors, barbers, detailers &amp; local pros</li>
           </ul>
           <div class="card-foot">
-            <a href="./crown-and-blade/" class="btn btn-outline">View Live Demo Site</a>
-            <a href="#quote" class="btn btn-ghost" onclick="selectService('Website Revamp / Custom Site')">Request Web Quote →</a>
+            <a href="./crown-and-blade/" class="btn btn-outline">Preview Live Demo Site</a>
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Website Revamp')">Request Web Quote →</a>
           </div>
         </article>
 
@@ -1180,15 +1367,15 @@
             </svg>
           </div>
           <h3>Short-Form Content (Reels, TikTok &amp; Shorts)</h3>
-          <p>High-retention vertical videos for realtors and local brands who want consistent reach on Instagram, TikTok, and YouTube Shorts without spending hours editing.</p>
+          <p>High-retention vertical videos for realtors, yacht brokers, and local brands who want consistent reach on Instagram, TikTok, and YouTube Shorts without spending hours editing.</p>
           <ul class="check-list">
-            <li>Property listing Reels (from drone footage, walkthroughs, or photos)</li>
+            <li>Property &amp; listing Reels (from drone footage, walkthroughs, or photos)</li>
             <li>Clean captions, beat-synced pacing &amp; attention-grabbing hooks</li>
-            <li>Combine with an aerial shoot for a full listing media package</li>
-            <li>Single-project packs or monthly content retainers</li>
+            <li>Pair with an aerial shoot for a full listing media package</li>
+            <li>Single-project packs or recurring monthly content</li>
           </ul>
           <div class="card-foot">
-            <a href="#quote" class="btn btn-ghost" onclick="selectService('Short-Form Content (Reels / TikToks)')">Request Content Quote →</a>
+            <a href="#quote" class="btn btn-ghost" onclick="selectService('Short-Form Content')">Request Content Quote →</a>
           </div>
         </article>
       </div>
@@ -1197,13 +1384,13 @@
       <div class="offer-banner">
         <div>
           <span class="badge badge-gold">Limited Introductory Offer</span>
-          <h3>Discounted portfolio-building rates for early Texoma &amp; DFW clients.</h3>
+          <h3>Discounted portfolio-building rates for early clients.</h3>
           <p>
-            We're actively expanding our local portfolio across aerial shoots, website revamps, and short-form content. If you're open to letting us feature your finished project as a showcase piece, reach out now for <strong>significantly reduced portfolio-building pricing</strong>—same quality, fast turnaround, fraction of typical agency rates.
+            We're actively expanding our showcase across aerial shoots, yacht listings, website revamps, and short-form content. If you're open to letting us feature your finished project in our portfolio, reach out now for <strong>significantly reduced introductory pricing</strong>—same quality, fraction of typical agency rates.
           </p>
         </div>
         <div>
-          <a href="#quote" class="btn btn-primary" style="padding:15px 26px; white-space:nowrap;" onclick="selectService('Intro Portfolio-Building Bundle')">
+          <a href="#quote" class="btn btn-primary" style="padding:15px 26px; white-space:nowrap;" onclick="selectService('Other', true)">
             Claim Portfolio Rate →
           </a>
         </div>
@@ -1211,27 +1398,26 @@
     </div>
   </section>
 
-  <!-- Section 4: Service Area -->
+  <!-- Section 4: Coverage Area -->
   <section id="area" class="section-alt">
     <div class="container">
       <div class="section-head" style="margin-bottom:26px;">
-        <span class="eyebrow">Coverage Area</span>
-        <h2>Based in <em>Texoma</em>, serving all of <em>DFW</em>.</h2>
-        <p>On-location drone shoots across North Texas &amp; Southern Oklahoma—and website / short-form editing available both locally and remotely.</p>
+        <span class="eyebrow">Coverage</span>
+        <h2>Based in <em>Texoma</em>, serving <em>DFW</em> — and open to travel.</h2>
+        <p>On-location drone shoots across Texoma, Dallas–Fort Worth, and Southern Oklahoma. Have a project farther out? <strong>We're open to traveling beyond our usual range—just ask.</strong> Website revamps &amp; short-form editing are available anywhere.</p>
       </div>
 
       <div class="area-wrap">
+        <span class="area-chip highlight">Denison &amp; Sherman</span>
         <span class="area-chip highlight">Lake Texoma</span>
-        <span class="area-chip highlight">Sherman &amp; Denison</span>
+        <span class="area-chip highlight">Durant, OK</span>
         <span class="area-chip highlight">Dallas–Fort Worth (DFW)</span>
         <span class="area-chip">McKinney</span>
         <span class="area-chip">Frisco</span>
-        <span class="area-chip">Prosper</span>
-        <span class="area-chip">Celina</span>
+        <span class="area-chip">Prosper &amp; Celina</span>
         <span class="area-chip">Plano &amp; Allen</span>
         <span class="area-chip">Gainesville</span>
-        <span class="area-chip">Durant, OK</span>
-        <span class="area-chip">North Texas Surrounding Areas</span>
+        <span class="area-chip highlight">Farther Out? Just Ask →</span>
       </div>
     </div>
   </section>
@@ -1244,7 +1430,7 @@
           <div class="section-head" style="margin-bottom:26px;">
             <span class="eyebrow">Get Started</span>
             <h2>Let's talk about your <em>next project</em>.</h2>
-            <p>Text, call, or drop a quick quote request. Most quotes go out the same day—and if you're interested in a website revamp, ask about a free custom preview.</p>
+            <p>Text, call, or drop a quick quote request. If you're interested in a website revamp, ask about a free custom preview.</p>
           </div>
 
           <div class="contact-cards">
@@ -1282,7 +1468,7 @@
 
         <div class="quote-form-card">
           <h3>Request a Custom Quote</h3>
-          <p class="sub">No obligation—tell us what you need and we'll send back options fast.</p>
+          <p class="sub">No obligation—tell us what you need and we'll send back options. Fields marked <span style="color:var(--gold);">*</span> are required.</p>
 
           <form id="quoteForm" class="form-grid" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="052b6b14-eda3-4bff-a02a-02d823914979" />
@@ -1292,41 +1478,41 @@
 
             <div class="form-row">
               <div class="field">
-                <label for="qName">Your Name</label>
+                <label for="qName">Your Name<span class="req-star">*</span></label>
                 <input id="qName" name="name" type="text" placeholder="Jordan Smith" required />
               </div>
               <div class="field">
-                <label for="qEmail">Email</label>
+                <label for="qEmail">Email<span class="req-star">*</span></label>
                 <input id="qEmail" name="email" type="email" placeholder="jordan@example.com" required />
               </div>
             </div>
 
             <div class="form-row">
               <div class="field">
-                <label for="qPhone">Phone Number</label>
-                <input id="qPhone" name="phone" type="tel" placeholder="(903) 555-0142" />
+                <label for="qPhone">Phone Number<span class="opt-note">(optional)</span></label>
+                <input id="qPhone" name="phone" type="tel" inputmode="numeric" maxlength="14" placeholder="(903) 123-4567" />
               </div>
               <div class="field">
-                <label for="qLocation">City / Area</label>
-                <input id="qLocation" name="location" type="text" placeholder="e.g., Sherman, Lake Texoma, Frisco" />
+                <label for="qLocation">City / Area<span class="opt-note">(optional)</span></label>
+                <input id="qLocation" name="location" type="text" placeholder="e.g., Denison, Sherman, Durant" />
               </div>
             </div>
 
             <div class="field">
               <label for="qService">Service Needed</label>
-              <select id="qService" name="service" required>
-                <option>Real Estate Aerial Photography &amp; Video</option>
-                <option>Construction Progress Aerials</option>
-                <option>Commercial / Waterfront Aerials</option>
-                <option>Website Revamp / Custom Site</option>
-                <option>Short-Form Content (Reels / TikToks)</option>
-                <option>Intro Portfolio-Building Bundle</option>
+              <select id="qService" name="service">
+                <option>Residential Aerial</option>
+                <option>Commercial Aerial</option>
+                <option>Recurring Aerial</option>
+                <option>Short-Form Content</option>
+                <option>Website Revamp</option>
+                <option>Other</option>
               </select>
             </div>
 
             <div class="field">
-              <label for="qDetails">Project Details</label>
-              <textarea id="qDetails" name="message" placeholder="Tell us about your property, business website, or content goals + your ideal timeline..." required></textarea>
+              <label for="qDetails">Project Details<span class="req-star">*</span></label>
+              <textarea id="qDetails" name="message" placeholder="Tell us about your property, yacht listing, website, or content goals + your ideal timeline..." required></textarea>
             </div>
 
             <label class="checkbox-row">
@@ -1348,12 +1534,11 @@
   <!-- Footer -->
   <footer>
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Kinghorn Studio • FAA Part 107 Certified • Texoma &amp; DFW</span>
+      <span>© <span id="year"></span> Kinghorn Studio • FAA Part 107 Certified • Texoma, DFW &amp; Beyond</span>
       <div class="footer-links">
         <a href="tel:9036476432">(903) 647-6432</a>
         <a href="mailto:kinghornaerial@gmail.com">kinghornaerial@gmail.com</a>
         <a href="https://www.instagram.com/kinghornaerials/" target="_blank" rel="noopener">@kinghornaerials</a>
-        <a href="./crown-and-blade/">Sample Web Demo</a>
       </div>
     </div>
   </footer>
@@ -1378,8 +1563,23 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
+    // Auto-format US phone number as (xxx) xxx-xxxx
+    const phoneInput = document.getElementById('qPhone');
+    phoneInput.addEventListener('input', (e) => {
+      let digits = e.target.value.replace(/\D/g, '').slice(0, 10);
+      if (digits.length >= 7) {
+        e.target.value = `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;
+      } else if (digits.length >= 4) {
+        e.target.value = `(${digits.slice(0, 3)}) ${digits.slice(3)}`;
+      } else if (digits.length > 0) {
+        e.target.value = `(${digits}`;
+      } else {
+        e.target.value = '';
+      }
+    });
+
     // Service pre-selection helper
-    function selectService(serviceName) {
+    function selectService(serviceName, checkIntro) {
       const sel = document.getElementById('qService');
       for (const opt of sel.options) {
         if (opt.text.toLowerCase() === serviceName.toLowerCase()) {
@@ -1387,53 +1587,156 @@
           break;
         }
       }
-      if (serviceName.toLowerCase().includes('portfolio')) {
+      if (checkIntro) {
         document.getElementById('qIntroRate').checked = true;
       }
     }
 
-    // Portfolio category filter
-    const shots = Array.from(document.querySelectorAll('.shot'));
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-        shots.forEach(s => {
-          s.style.display = (filter === 'all' || s.dataset.cat === filter) ? 'block' : 'none';
-        });
+    // Portfolio Collections Data (3 Folders)
+    const portfolioFolders = {
+      realestate: {
+        title: 'Real Estate',
+        desc: 'Residential exteriors, luxury pools, custom patios & overhead property layouts.',
+        items: [
+          {
+            src: './assets/twilight-pool-topdown.jpg',
+            alt: 'Overhead aerial view of custom resort-style pool, spa, rock slide, and putting green',
+            tag: 'Real Estate • Overhead',
+            title: 'Luxury Backyard & Pool Top-Down',
+            sub: 'Overhead architectural highlight of custom pool, spa & putting green'
+          },
+          {
+            src: './assets/twilight-patio-estate.jpg',
+            alt: 'Aerial view of custom timber-framed patio, lit stone stairs, and outdoor kitchen',
+            tag: 'Real Estate • Exterior',
+            title: 'Custom Patio & Outdoor Living',
+            sub: 'Warm exterior lighting framed against an evening sky'
+          }
+        ]
+      },
+      commercial: {
+        title: 'Commercial',
+        desc: 'Coastal landmarks, hospitality venues & commercial imagery captured in Galveston, TX.',
+        items: [
+          {
+            src: './assets/coastal-pier-sunset.jpg',
+            alt: 'Wide sunset aerial of illuminated Galveston Pleasure Pier over the Gulf',
+            tag: 'Commercial • Galveston, TX',
+            title: 'Galveston Pleasure Pier at Sunset',
+            sub: 'Wide coastal hospitality & attraction shot over the Gulf'
+          },
+          {
+            src: './assets/coastal-pier-twilight.jpg',
+            alt: 'Angled evening aerial of Galveston Ferris wheel and pier lights reflecting over water',
+            tag: 'Commercial • Galveston, TX',
+            title: 'Galveston Boardwalk & Reflections',
+            sub: 'Crisp low-light aerial detail & water reflections'
+          }
+        ]
+      },
+      adventure: {
+        title: 'Adventure',
+        desc: 'Lake Texoma boating & open-water horizons — San Diego aerial collection coming soon.',
+        items: [
+          {
+            src: './assets/lake-texoma-golden.jpg',
+            alt: 'Golden hour sunset aerial over Lake Texoma with boat silhouette and rocky shoreline',
+            tag: 'Adventure • Lake Texoma',
+            title: 'Lake Texoma Golden Hour',
+            sub: 'Boat silhouette & rocky jetty along the Lake Texoma shoreline'
+          },
+          {
+            src: './assets/lake-texoma-dusk.jpg',
+            alt: 'Pink and lavender dusk sky reflected across glassy Lake Texoma water with moored boat',
+            tag: 'Adventure • Lake Texoma',
+            title: 'Glassy Dusk on Lake Texoma',
+            sub: 'Boat anchored on calm open water under a pastel Texas sky'
+          }
+        ]
+      }
+    };
+
+    const folderCards = Array.from(document.querySelectorAll('.folder-card'));
+    const drawer = document.getElementById('folderDrawer');
+    const drawerTitle = document.getElementById('drawerTitle');
+    const drawerDesc = document.getElementById('drawerDesc');
+    const drawerGrid = document.getElementById('drawerGrid');
+    const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+
+    let activeFolderKey = null;
+    let currentLightboxItems = [];
+    let currentIdx = 0;
+
+    function openFolder(key) {
+      if (activeFolderKey === key) {
+        closeFolder();
+        return;
+      }
+      const data = portfolioFolders[key];
+      if (!data) return;
+
+      activeFolderKey = key;
+      folderCards.forEach(c => {
+        const isMatch = c.dataset.folder === key;
+        c.classList.toggle('active', isMatch);
+        c.setAttribute('aria-expanded', isMatch ? 'true' : 'false');
       });
-    });
+
+      drawerTitle.textContent = data.title;
+      drawerDesc.textContent = data.desc;
+      drawerGrid.innerHTML = '';
+
+      data.items.forEach((item, idx) => {
+        const fig = document.createElement('figure');
+        fig.className = 'shot';
+        fig.innerHTML = `
+          <img src="${item.src}" alt="${item.alt}" loading="lazy" decoding="async" />
+          <figcaption class="shot-overlay">
+            <span class="shot-tag">${item.tag}</span>
+            <span class="shot-title">${item.title}</span>
+            <span class="shot-sub">${item.sub}</span>
+          </figcaption>
+        `;
+        fig.addEventListener('click', () => openLightbox(data.items, idx));
+        drawerGrid.appendChild(fig);
+      });
+
+      drawer.classList.add('open');
+      drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function closeFolder() {
+      activeFolderKey = null;
+      folderCards.forEach(c => {
+        c.classList.remove('active');
+        c.setAttribute('aria-expanded', 'false');
+      });
+      drawer.classList.remove('open');
+    }
+
+    folderCards.forEach(c => c.addEventListener('click', () => openFolder(c.dataset.folder)));
+    closeDrawerBtn.addEventListener('click', closeFolder);
 
     // Fullscreen Lightbox
     const lightbox = document.getElementById('lightbox');
     const lbImg = document.getElementById('lbImg');
     const lbCaption = document.getElementById('lbCaption');
-    let currentIdx = 0;
 
-    function getVisibleShots() {
-      return shots.filter(s => s.style.display !== 'none');
-    }
-
-    function openLightbox(shotEl) {
-      const visible = getVisibleShots();
-      currentIdx = visible.indexOf(shotEl);
+    function openLightbox(items, idx) {
+      currentLightboxItems = items;
+      currentIdx = idx;
       renderLightbox();
       lightbox.classList.add('open');
       lightbox.setAttribute('aria-hidden', 'false');
     }
 
     function renderLightbox() {
-      const visible = getVisibleShots();
-      if (!visible.length) return;
-      currentIdx = (currentIdx + visible.length) % visible.length;
-      const el = visible[currentIdx];
-      const img = el.querySelector('img');
-      const tag = el.querySelector('.shot-tag').textContent;
-      const title = el.querySelector('.shot-title').textContent;
-      lbImg.src = img.src;
-      lbImg.alt = img.alt;
-      lbCaption.innerHTML = `<span>${tag}</span>${title}`;
+      if (!currentLightboxItems.length) return;
+      currentIdx = (currentIdx + currentLightboxItems.length) % currentLightboxItems.length;
+      const item = currentLightboxItems[currentIdx];
+      lbImg.src = item.src;
+      lbImg.alt = item.alt;
+      lbCaption.innerHTML = `<span>${item.tag}</span>${item.title}`;
     }
 
     function closeLightbox() {
@@ -1441,7 +1744,6 @@
       lightbox.setAttribute('aria-hidden', 'true');
     }
 
-    shots.forEach(s => s.addEventListener('click', () => openLightbox(s)));
     document.getElementById('lbClose').addEventListener('click', closeLightbox);
     document.getElementById('lbPrev').addEventListener('click', () => { currentIdx--; renderLightbox(); });
     document.getElementById('lbNext').addEventListener('click', () => { currentIdx++; renderLightbox(); });
@@ -1453,7 +1755,7 @@
       if (e.key === 'ArrowRight') { currentIdx++; renderLightbox(); }
     });
 
-    // Live Quote Form -> Web3Forms AJAX (delivers directly to kinghornaerial@gmail.com)
+    // Live Quote Form -> Web3Forms FormData (delivers directly to kinghornaerial@gmail.com)
     const quoteForm = document.getElementById('quoteForm');
     const submitBtn = document.getElementById('submitBtn');
     const formStatus = document.getElementById('formStatus');
@@ -1467,7 +1769,7 @@
       const email = document.getElementById('qEmail').value.trim();
       const phone = document.getElementById('qPhone').value.trim();
       const service = document.getElementById('qService').value;
-      const location = document.getElementById('qLocation').value.trim() || 'Texoma / DFW';
+      const location = document.getElementById('qLocation').value.trim() || 'Not specified';
       const details = document.getElementById('qDetails').value.trim();
       const introRate = document.getElementById('qIntroRate').checked ? 'Yes — requested portfolio-building intro rate' : 'Standard quote';
 
@@ -1494,7 +1796,7 @@
         }
       } catch (err) {
         const mailSubject = encodeURIComponent(`Quote Request: ${service}`);
-        const mailBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\nLocation: ${location}\nIntro Rate: ${introRate}\n\nDetails:\n${details}`);
+        const mailBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone || 'Not provided'}\nService: ${service}\nLocation: ${location}\nIntro Rate: ${introRate}\n\nDetails:\n${details}`);
         formStatus.innerHTML = `
           <strong>Almost sent!</strong> Tap either button to send your request directly:<br/>
           <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
